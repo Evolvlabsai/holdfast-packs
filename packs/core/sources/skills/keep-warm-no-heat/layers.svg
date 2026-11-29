@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none" stroke="#1C1F1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>keep-warm-no-heat: layers</title>
+  <path class="tint" fill="#1C1F1A" fill-opacity="0.14" stroke="none" d="M92 64 Q120 58 148 64 L154 118 Q120 124 86 118 Z"/>
+  <path class="accent tint" fill="#D88A13" fill-opacity="0.28" stroke="none" d="M106 34 C106 12 134 12 134 34 Z"/>
+  <path class="accent tint" fill="#D88A13" fill-opacity="0.28" stroke="none" d="M104 58 Q120 66 136 58 L136 64 Q120 72 104 64 Z"/>
+  <path class="accent tint" fill="#D88A13" fill-opacity="0.28" stroke="none" d="M98 130 L110 130 L110 138 L118 138 Q122 144 116 144 L98 144 Z"/>
+  <path class="accent tint" fill="#D88A13" fill-opacity="0.28" stroke="none" d="M142 130 L130 130 L130 138 L122 138 Q118 144 124 144 L142 144 Z"/>
+  <path d="M109 48 C109 41.9 113.9 37 120 37 C126.1 37 131 41.9 131 48 C131 54.1 126.1 59 120 59 C113.9 59 109 54.1 109 48 Z"/>
+  <path class="accent" stroke="#D88A13" d="M106 34 C106 12 134 12 134 34 Z"/>
+  <path class="accent" stroke="#D88A13" d="M106 32 L134 32 Q136 32 136 34 L136 37 Q136 39 134 39 L106 39 Q104 39 104 37 L104 34 Q104 32 106 32 Z"/>
+  <path class="accent" stroke="#D88A13" d="M116 10 C116 7.8 117.8 6 120 6 C122.2 6 124 7.8 124 10 C124 12.2 122.2 14 120 14 C117.8 14 116 12.2 116 10 Z"/>
+  <path class="accent thin" stroke="#D88A13" stroke-width="1.2" d="M110 33 L110 38 M116 33 L116 38 M122 33 L122 38 M128 33 L128 38"/>
+  <path d="M92 64 Q120 58 148 64 L154 118 Q120 124 86 118 Z"/>
+  <path d="M92 64 L72 104 L80 108 L96 82"/>
+  <path d="M148 64 L168 104 L160 108 L144 82"/>
+  <path d="M71 112 C71 109.2 73.2 107 76 107 C78.8 107 81 109.2 81 112 C81 114.8 78.8 117 76 117 C73.2 117 71 114.8 71 112 Z"/>
+  <path d="M159 112 C159 109.2 161.2 107 164 107 C166.8 107 169 109.2 169 112 C169 114.8 166.8 117 164 117 C161.2 117 159 114.8 159 112 Z"/>
+  <path class="thin" stroke-width="1.2" d="M102 76 L101 112 M111 74 L111 116 M129 74 L129 116 M138 76 L139 112"/>
+  <path class="thin" stroke-width="1.2" d="M88 122 Q120 127 152 122"/>
+  <path class="accent" stroke="#D88A13" d="M104 58 Q120 66 136 58 L136 64 Q120 72 104 64 Z"/>
+  <path class="accent" stroke="#D88A13" d="M128 68 L132 94 L124 94 L122 70"/>
+  <path d="M96 121 L98 131 M144 121 L142 131 M118 123 L119 131 M122 123 L121 131"/>
+  <path class="accent" stroke="#D88A13" d="M98 130 L110 130 L110 138 L118 138 Q122 144 116 144 L98 144 Z"/>
+  <path class="accent" stroke="#D88A13" d="M142 130 L130 130 L130 138 L122 138 Q118 144 124 144 L142 144 Z"/>
+  <path class="accent thin" stroke="#D88A13" stroke-width="1.2" d="M100 134 L108 134 M132 134 L140 134"/>
+  <path d="M12 144 L228 144"/>
+</svg>

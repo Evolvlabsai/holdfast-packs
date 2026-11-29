@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none" stroke="#1C1F1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>make-water-safe: let cloudy water settle, then pour it through a cloth</title>
+  <path class="water tint" fill="#2B7BB9" fill-opacity="0.28" stroke="none" d="M24 82 L72 82 L72 130 Q72 134 68 134 L28 134 Q24 134 24 130 Z"/>
+  <path class="tint" fill="#1C1F1A" fill-opacity="0.28" stroke="none" d="M24 122 Q36 117 48 122 Q60 127 72 122 L72 130 Q72 134 68 134 L28 134 Q24 134 24 130 Z"/>
+  <path class="water tint" fill="#2B7BB9" fill-opacity="0.28" stroke="none" d="M117 48 L146 52 L148 62 L118 60 Z"/>
+  <path class="water tint" fill="#2B7BB9" fill-opacity="0.28" stroke="none" d="M134 116 L206 116 L206 130 Q206 134 202 134 L138 134 Q134 134 134 130 Z"/>
+  <path d="M22 70 L22 130 Q22 136 28 136 L68 136 Q74 136 74 130 L74 70"/>
+  <path d="M18 70 L78 70"/>
+  <path class="water" stroke="#2B7BB9" d="M24 82 L72 82"/>
+  <path class="thin" stroke-width="1.2" d="M24 122 Q36 117 48 122 Q60 127 72 122"/>
+  <path class="solid" fill="#1C1F1A" stroke="none" d="M38 100 C38 99 38.9 98 40 98 C41.1 98 42 99 42 100 C42 101 41.1 102 40 102 C38.9 102 38 101 38 100 Z M56 108 C56 107 56.9 106 58 106 C59.1 106 60 107 60 108 C60 109 59.1 110 58 110 C56.9 110 56 109 56 108 Z M46 114 C46 113 46.9 112 48 112 C49.1 112 50 113 50 114 C50 115 49.1 116 48 116 C46.9 116 46 115 46 114 Z"/>
+  <path d="M146 34 L116 30 L118 60 L148 62"/>
+  <path class="water" stroke="#2B7BB9" stroke-width="4" d="M148 62 Q164 72 168 108"/>
+  <path d="M132 96 L132 130 Q132 136 138 136 L202 136 Q208 136 208 130 L208 96"/>
+  <path d="M126 96 L214 96"/>
+  <path d="M126 96 Q170 124 214 96 M126 96 L121 110 M214 96 L219 110"/>
+  <path class="thin" stroke-width="1.2" d="M140 101 L144 110 M156 104 L158 112 M184 104 L182 112 M200 101 L196 110"/>
+  <path class="water" stroke="#2B7BB9" d="M134 116 L158 116 M182 116 L206 116"/>
+  <path class="water thin" stroke="#2B7BB9" stroke-width="1.2" d="M168 112 L168 122 M164 120 L164 126 M172 120 L172 126"/>
+  <path d="M12 136 L228 136"/>
+</svg>
