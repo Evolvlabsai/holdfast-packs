@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none" stroke="#1C1F1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>fire-extinguisher: squeeze</title>
+  <path class="tint" fill="#1C1F1A" fill-opacity="0.14" stroke="none" d="M 144.4 110.2 C 155.4 114.6 162 123.4 162 134.4 L 162 152 L 144.4 152 Z"/>
+  <path d="M 96 152 L 96 134.4 C 96 116.8 109.2 108 129 108 C 148.8 108 162 116.8 162 134.4 L 162 152"/>
+  <path class="thin" stroke-width="1.2" d="M 96 147.6 L 162 147.6"/>
+  <path d="M 120.2 108 L 120.2 97 L 137.8 97 L 137.8 108"/>
+  <path d="M 111.4 97 L 151 97 L 151 77.2 L 111.4 77.2 Z"/>
+  <path d="M 151 94.8 L 197.2 94.8"/>
+  <path class="thin" stroke-width="1.2" d="M 135.6 77.2 L 197.2 55.2"/>
+  <path class="accent" stroke="#D88A13" d="M 135.6 77.2 L 197.2 88.2"/>
+  <path d="M 111.4 88.2 C 87.2 90.4 74 112.4 74 143.2"/>
+  <path d="M184 15.6 L184 59.6 M179.7 51.7 L184 59.6 L188.3 51.7"/>
+  <path d="M184 130 L184 103.6 M188.3 111.5 L184 103.6 L179.7 111.5"/>
+</svg>

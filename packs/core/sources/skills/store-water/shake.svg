@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none" stroke="#1C1F1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>store-water: cap it, shake it, wait 30 seconds, pour it out</title>
+  <path class="water tint" fill="#2B7BB9" fill-opacity="0.28" stroke="none" d="M38 84 L94 76 L98 114 L40 120 Z"/>
+  <path class="accent tint" fill="#D88A13" fill-opacity="0.28" stroke="none" d="M170 70 L170 40 C186.6 40 200 53.4 200 70 C200 86.6 186.6 100 170 100 Z"/>
+  <path d="M40 120 L32 64 Q30 54 40 50 L50 46 L50 32 L66 30 L68 44 L78 46 Q88 48 90 58 L98 114 Z"/>
+  <path class="solid" fill="#1C1F1A" stroke="none" d="M47 32 L69 30 L68 24 L47 26 Z"/>
+  <path class="water" stroke="#2B7BB9" d="M36 82 L94 74"/>
+  <path class="accent thin" stroke="#D88A13" stroke-width="1.2" d="M16 56 Q10 70 16 84 M22 62 Q18 70 22 78 M108 52 Q116 66 110 80 M102 58 Q106 66 103 74"/>
+  <path d="M140 70 C140 53.4 153.4 40 170 40 C186.6 40 200 53.4 200 70 C200 86.6 186.6 100 170 100 C153.4 100 140 86.6 140 70 Z"/>
+  <path d="M164 34 L176 34 M170 34 L170 40 M196 46 L202 40"/>
+  <path class="accent" stroke="#D88A13" stroke-width="3.5" d="M170 70 L170 48 M170 70 L170 70"/>
+  <path class="solid" fill="#1C1F1A" stroke="none" d="M167.5 70 C167.5 68.6 168.6 67.5 170 67.5 C171.4 67.5 172.5 68.6 172.5 70 C172.5 71.4 171.4 72.5 170 72.5 C168.6 72.5 167.5 71.4 167.5 70 Z"/>
+  <path d="M12 140 L228 140"/>
+</svg>

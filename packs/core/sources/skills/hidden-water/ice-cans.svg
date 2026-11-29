@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none" stroke="#1C1F1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>hidden-water: melted ice cubes and the liquid from canned fruit</title>
+  <path class="water tint" fill="#2B7BB9" fill-opacity="0.28" stroke="none" d="M24 96 Q26 130 64 132 Q102 130 104 96 Z"/>
+  <path class="water tint" fill="#2B7BB9" fill-opacity="0.28" stroke="none" d="M132 112 L172 112 L172 132 L132 132 Z"/>
+  <path d="M18 96 L110 96 M22 96 Q24 132 64 134 Q104 132 106 96"/>
+  <path d="M36 82 L52 79.6 L49.6 98 L33.6 100.4 Z"/>
+  <path class="thin" stroke-width="1.2" d="M40 86 L44 86"/>
+  <path d="M58 78 L74 79.8 L75.8 94 L59.8 92.2 Z"/>
+  <path class="thin" stroke-width="1.2" d="M62 82 L66 82"/>
+  <path d="M80 84 L96 82.8 L94.8 100 L78.8 101.2 Z"/>
+  <path class="thin" stroke-width="1.2" d="M84 88 L88 88"/>
+  <path class="water thin" stroke="#2B7BB9" stroke-width="1.2" d="M48 110 Q56 106 64 110 Q72 114 80 110"/>
+  <path class="water solid" fill="#2B7BB9" stroke="none" d="M44 98 C41 103 41 106 44 106 C47 106 47 103 44 98 Z"/>
+  <path class="water solid" fill="#2B7BB9" stroke="none" d="M72 96 C69 101 69 104 72 104 C75 104 75 101 72 96 Z"/>
+  <path d="M140 30 L178 18 L190 56 L152 68 Z"/>
+  <path class="thin" stroke-width="1.2" d="M142 49 C142 38.5 143.8 30 146 30 C148.2 30 150 38.5 150 49 C150 59.5 148.2 68 146 68 C143.8 68 142 59.5 142 49 Z"/>
+  <path class="thin" stroke-width="1.2" d="M144 38 L182 26 M148 60 L186 48"/>
+  <path class="water" stroke="#2B7BB9" d="M142 52 C134 64 140 80 150 100"/>
+  <path class="water thin" stroke="#2B7BB9" stroke-width="1.2" d="M146 54 C140 66 146 82 154 100"/>
+  <path d="M128 98 L134 138 Q134 142 138 142 L166 142 Q170 142 170 138 L176 98"/>
+  <path class="water" stroke="#2B7BB9" d="M131 112 L173 112"/>
+  <path d="M12 144 L228 144"/>
+</svg>

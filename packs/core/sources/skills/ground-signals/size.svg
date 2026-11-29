@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none" stroke="#1C1F1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>ground-signals: size</title>
+  <path class="tint" fill="#1C1F1A" fill-opacity="0.14" stroke="none" d="M60 24 L76 20 L112 112 L148 20 L164 24 L119 140 L105 140 Z"/>
+  <path d="M60 24 L76 20 L112 112 L148 20 L164 24 L119 140 L105 140 Z"/>
+  <path class="thin" stroke-width="1.2" d="M60 10 L164 10 M60 6 L60 14 M164 6 L164 14"/>
+  <path class="thin" stroke-width="1.2" d="M40 20 L40 140 M36 20 L44 20 M36 140 L44 140"/>
+  <path class="accent" stroke="#D88A13" d="M60 8 L60 12 M164 8 L164 12 M60 10 L164 10 M38 20 L42 20 M38 140 L42 140 M40 20 L40 140"/>
+  <path d="M200.4 107.6 C200.4 105.6 202 104 204 104 C206 104 207.6 105.6 207.6 107.6 C207.6 109.6 206 111.2 204 111.2 C202 111.2 200.4 109.6 200.4 107.6 Z M204 111.2 L204 124.9 M198.2 140 L204 124.9 L209.8 140 M197.5 118.4 L204 114.1 L210.5 118.4"/>
+  <path class="thin" stroke-width="1.2" d="M183 148 L181 144 M186 148 L186 142 M189 148 L191 144 M223 146 L221 142 M226 146 L226 140 M229 146 L231 142 M21 150 L19 146 M24 150 L24 144 M27 150 L29 146 M137 152 L135 148 M140 152 L140 146 M143 152 L145 148 M87 152 L85 148 M90 152 L90 146 M93 152 L95 148"/>
+</svg>

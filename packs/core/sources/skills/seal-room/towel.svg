@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none" stroke="#1C1F1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>seal-room: wet towel at the door</title>
+  <path class="tint" fill="#1C1F1A" fill-opacity="0.14" stroke="none" d="M80 18 L160 18 L160 132 L80 132 Z"/>
+  <path d="M80 18 L160 18 L160 132 M80 132 L80 18"/>
+  <path class="thin" stroke-width="1.2" d="M92 30 L148 30 L148 70 L92 70 Z M92 82 L148 82 L148 122 L92 122 Z"/>
+  <path d="M142 78 C142 75.8 143.8 74 146 74 C148.2 74 150 75.8 150 78 C150 80.2 148.2 82 146 82 C143.8 82 142 80.2 142 78 Z"/>
+  <path class="water tint" fill="#2B7BB9" fill-opacity="0.25" stroke="none" d="M72 132 L168 132 C174 132 176 136 176 139 C176 142 174 146 168 146 L72 146 C66 146 64 142 64 139 C64 136 66 132 72 132 Z"/>
+  <path class="water" stroke="#2B7BB9" d="M72 132 L168 132 C174 132 176 136 176 139 C176 142 174 146 168 146 L72 146 C66 146 64 142 64 139 C64 136 66 132 72 132 Z"/>
+  <path class="water thin" stroke="#2B7BB9" stroke-width="1.2" d="M92 134 L92 144 M112 134 L112 144 M132 134 L132 144 M152 134 L152 144"/>
+  <path class="water thin" stroke="#2B7BB9" stroke-width="1.2" d="M190 120 C194 126 196 130 192 133 C189 135 185 132 186 128 C187 125 189 123 190 120 Z M204 104 C208 110 210 114 206 117 C203 119 199 116 200 112 C201 109 203 107 204 104 Z"/>
+  <path d="M8 146 L64 146 M176 146 L232 146"/>
+  <path class="thin" stroke-width="1.2" d="M16 146 L8 156 M40 146 L32 156 M200 146 L192 156 M224 146 L216 156"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none" stroke="#1C1F1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>debris-hut: ridgepole</title>
+  <path d="M8 140 L232 140"/>
+  <path d="M44 140 L44 116 M44 116 L37 105 M44 116 L51 106"/>
+  <path class="accent" stroke="#D88A13" d="M44 112 L214 140"/>
+  <path class="thin" stroke-width="1.2" d="M61 133 C61 130.2 63.2 128 66 128 C68.8 128 71 130.2 71 133 C71 135.8 68.8 138 66 138 C63.2 138 61 135.8 61 133 Z M72 134 L118 134 M118 134 L150 131 M118 134 L150 137 M84 134 L100 128"/>
+  <path d="M16.4 89.6 C16.4 86.5 18.9 84 22 84 C25.1 84 27.6 86.5 27.6 89.6 C27.6 92.7 25.1 95.2 22 95.2 C18.9 95.2 16.4 92.7 16.4 89.6 Z M22 95.2 L22 116.5 M13 140 L22 116.5 L31 140 M11.9 106.4 L22 99.7 L32.1 106.4"/>
+  <path class="thin" stroke-width="1.2" d="M8 116 L36 116"/>
+  <path class="thin" stroke-width="1.2" d="M117 150 L115 146 M120 150 L120 144 M123 150 L125 146 M187 152 L185 148 M190 152 L190 146 M193 152 L195 148 M57 152 L55 148 M60 152 L60 146 M63 152 L65 148"/>
+</svg>

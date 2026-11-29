@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none" stroke="#1C1F1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>debris-hut: ribs</title>
+  <path d="M8 144 L232 144"/>
+  <path d="M44 144 L44 116 M44 116 L37 105 M44 116 L51 106"/>
+  <path class="thin" stroke-width="1.2" d="M48 113 L40 132 M66.3 116 L58.7 132 M84.7 119 L77.5 132 M103 122 L96.3 132 M121.3 125 L115.1 132 M139.7 128 L133.9 132 M158 131 L152.7 132 M176.3 134 L171.4 132 M194.7 137 L190.2 132"/>
+  <path class="accent" stroke="#D88A13" d="M44 112 L214 140"/>
+  <path d="M48 113 L60.8 150 M66.3 116 L78.3 150 M84.7 119 L95.9 150 M103 122 L113.5 150 M121.3 125 L131.1 150 M139.7 128 L148.7 150 M158 131 L166.2 150 M176.3 134 L183.8 150 M194.7 137 L201.4 150"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none" stroke="#1C1F1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>haybox-cooker: close</title>
+  <path class="tint" fill="#1C1F1A" fill-opacity="0.14" stroke="none" d="M30 60 C30 50 70 46 120 46 C170 46 210 50 210 60 L212 100 Q198 108 184 100 Q168 92 152 102 Q136 110 120 102 Q104 94 88 102 Q72 110 56 100 Q42 94 28 100 Z"/>
+  <path d="M44 104 L44 136 C44 140 48 142 52 142 L188 142 C192 142 196 140 196 136 L196 104"/>
+  <path d="M30 60 C30 50 70 46 120 46 C170 46 210 50 210 60 L212 100 Q198 108 184 100 Q168 92 152 102 Q136 110 120 102 Q104 94 88 102 Q72 110 56 100 Q42 94 28 100 Z"/>
+  <path class="thin" stroke-width="1.2" d="M70 52 C72 70 70 86 74 102 M120 48 C118 66 122 84 120 100 M170 52 C168 70 172 86 168 100"/>
+  <path class="thin" stroke-width="1.2" d="M96 118 L144 118 L144 128 L96 128 Z"/>
+  <path d="M192 24 C192 16.3 198.3 10 206 10 C213.7 10 220 16.3 220 24 C220 31.7 213.7 38 206 38 C198.3 38 192 31.7 192 24 Z"/>
+  <path class="accent" stroke="#D88A13" d="M206 24 L206 15 M206 24 L213 28"/>
+  <path class="thin" stroke-width="1.2" d="M206 12 L206 13 M218 24 L217 24 M206 36 L206 35 M194 24 L195 24"/>
+  <path d="M12 144 L228 144"/>
+</svg>

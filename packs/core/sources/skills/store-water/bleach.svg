@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none" stroke="#1C1F1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>store-water: one teaspoon of bleach into one quart of water</title>
+  <path class="water tint" fill="#2B7BB9" fill-opacity="0.28" stroke="none" d="M126 104 L178 104 L178 134 L126 134 Z"/>
+  <path d="M28 136 L28 72 Q28 62 38 60 L44 58 L44 46 L58 46 L58 58 L66 60 Q76 62 76 72 L76 136 Z"/>
+  <path class="thin" stroke-width="1.2" d="M36 92 L68 92 L68 120 L36 120 Z"/>
+  <path class="thin" stroke-width="1.2" d="M44 52 L58 52"/>
+  <path stroke-width="3" d="M86 40 L130 60"/>
+  <path d="M128 56 C134 52 146 54 148 62 C150 70 140 74 132 68 C128 66 126 60 128 56 Z"/>
+  <path class="accent solid" fill="#D88A13" stroke="none" d="M146 74 C143 79 142 82 142 84 C142 86 144 87 146 87 C148 87 150 86 150 84 C150 82 149 79 146 74 Z"/>
+  <path d="M122 92 L122 132 Q122 136 126 136 L178 136 Q182 136 182 132 L182 92"/>
+  <path d="M118 92 L186 92"/>
+  <path class="water" stroke="#2B7BB9" d="M126 104 L178 104"/>
+  <path class="thin" stroke-width="1.2" d="M174 100 L182 100 M174 112 L182 112 M174 124 L182 124"/>
+  <path d="M12 136 L228 136"/>
+</svg>

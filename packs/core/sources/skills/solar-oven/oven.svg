@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none" stroke="#1C1F1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>solar-oven: oven</title>
+  <path class="tint" fill="#1C1F1A" fill-opacity="0.14" stroke="none" d="M172 96 L204 76 L204 120 L172 140 Z"/>
+  <path class="accent tint" fill="#D88A13" fill-opacity="0.28" stroke="none" d="M18 32 C18 25.4 23.4 20 30 20 C36.6 20 42 25.4 42 32 C42 38.6 36.6 44 30 44 C23.4 44 18 38.6 18 32 Z"/>
+  <path class="accent" stroke="#D88A13" d="M18 32 C18 25.4 23.4 20 30 20 C36.6 20 42 25.4 42 32 C42 38.6 36.6 44 30 44 C23.4 44 18 38.6 18 32 Z"/>
+  <path class="accent" stroke="#D88A13" d="M30 12 L30 6 M30 52 L30 58 M10 32 L4 32 M50 32 L56 32 M16 18 L12 14 M44 18 L48 14 M16 46 L12 50 M44 46 L48 50"/>
+  <path d="M92 76 L112 22 L224 22 L204 76"/>
+  <path class="thin" stroke-width="1.2" d="M124 30 L118 48 M150 28 L140 60 M180 30 L172 52 M206 30 L198 58"/>
+  <path d="M60 96 L92 76 L204 76 L172 96 Z"/>
+  <path d="M60 96 L172 96 L172 140 L60 140 Z"/>
+  <path d="M172 140 L204 120 L204 76"/>
+  <path class="solid" fill="#1C1F1A" stroke="none" d="M118 92 C118 87 124 84 134 84 C144 84 150 87 150 92 Z"/>
+  <path class="water thin" stroke="#2B7BB9" stroke-width="1.2" d="M78 92 L94 81 M86 92 L102 81 M178 82 L190 79"/>
+  <path class="accent thin" stroke="#D88A13" stroke-width="1.2" d="M48 26 L146 30 M146 30 L134 84 M52 40 L122 52"/>
+  <path class="accent thin" stroke="#D88A13" stroke-width="1.2" d="M132.3 78.2 L134 84 L138 79.5"/>
+  <path d="M12 144 L228 144"/>
+</svg>

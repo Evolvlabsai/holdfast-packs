@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none" stroke="#1C1F1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>bucket-washer: hang</title>
+  <path class="accent tint" fill="#D88A13" fill-opacity="0.25" stroke="none" d="M186 30 C186 22.3 192.3 16 200 16 C207.7 16 214 22.3 214 30 C214 37.7 207.7 44 200 44 C192.3 44 186 37.7 186 30 Z"/>
+  <path class="accent" stroke="#D88A13" d="M190 30 C190 24.5 194.5 20 200 20 C205.5 20 210 24.5 210 30 C210 35.5 205.5 40 200 40 C194.5 40 190 35.5 190 30 Z"/>
+  <path class="accent" stroke="#D88A13" d="M215 30 L221 30 M210.6 40.6 L214.8 44.8 M200 45 L200 51 M189.4 40.6 L185.2 44.8 M185 30 L179 30 M189.4 19.4 L185.2 15.2 M200 15 L200 9 M210.6 19.4 L214.8 15.2"/>
+  <path d="M24 144 L24 44 M168 144 L168 44 M18 44 L30 44 M162 44 L174 44"/>
+  <path d="M24 48 Q96 62 168 48"/>
+  <path class="tint" fill="#1C1F1A" fill-opacity="0.14" stroke="none" d="M44 54 L58 53 Q64 60 70 53 L84 54 L94 70 L86 76 L82 70 L82 110 L46 110 L46 70 L42 76 L34 70 Z"/>
+  <path d="M44 54 L58 53 Q64 60 70 53 L84 54 L94 70 L86 76 L82 70 L82 110 L46 110 L46 70 L42 76 L34 70 Z"/>
+  <path class="thin" stroke-width="1.2" d="M58 53 Q64 66 70 53 M50 54 L50 50 M78 54 L78 50"/>
+  <path class="tint" fill="#1C1F1A" fill-opacity="0.14" stroke="none" d="M104 56 L148 55 L148 102 L104 104 Z"/>
+  <path d="M104 56 L148 55 L148 102 L104 104 Z"/>
+  <path class="thin" stroke-width="1.2" d="M104 94 L148 92 M104 98 L148 96 M110 56 L110 52 M142 55 L142 51"/>
+  <path class="water thin" stroke="#2B7BB9" stroke-width="1.2" d="M64 116 L64 120 M126 110 L126 114 M118 118 L118 122"/>
+  <path d="M12 144 L228 144"/>
+  <path class="thin" stroke-width="1.2" d="M20 144 L10 160 M54 144 L44 160 M88 144 L78 160 M122 144 L112 160 M156 144 L146 160 M190 144 L180 160 M224 144 L214 160"/>
+</svg>

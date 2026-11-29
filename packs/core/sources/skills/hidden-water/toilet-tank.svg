@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none" stroke="#1C1F1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>hidden-water: dip water from the toilet tank, not the bowl</title>
+  <path class="water tint" fill="#2B7BB9" fill-opacity="0.28" stroke="none" d="M58 46 L106 46 L106 86 L58 86 Z"/>
+  <path class="water tint" fill="#2B7BB9" fill-opacity="0.28" stroke="none" d="M74 41 L94 41 L94 49 L74 49 Z"/>
+  <path d="M54 30 L54 86 Q54 90 58 90 L106 90 Q110 90 110 86 L110 30"/>
+  <path class="water" stroke="#2B7BB9" d="M58 46 L106 46"/>
+  <path class="water thin" stroke="#2B7BB9" stroke-width="1.2" d="M62 34 L102 34"/>
+  <path d="M60 90 L60 100 L176 100 Q178 118 160 126 L132 132 L128 144 L84 144 L82 126 Q62 120 60 100"/>
+  <path class="thin" stroke-width="1.2" d="M70 100 Q74 112 96 116 L150 116 Q166 112 168 100"/>
+  <path class="accent" stroke="#D88A13" stroke-width="4" d="M113 103 L131 121 M131 103 L113 121"/>
+  <path d="M70 14 L74 50 L94 50 L98 14 Z"/>
+  <path class="water" stroke="#2B7BB9" d="M73 40 L95 40"/>
+  <path stroke-width="3" d="M98 22 L120 4"/>
+  <path class="accent" stroke="#D88A13" stroke-width="4" d="M118 30 L124.7 37 L138 23"/>
+  <path d="M12 144 L228 144"/>
+</svg>
