@@ -73,6 +73,14 @@
     border-left: 4px solid var(--amber); padding: .6rem 0 .6rem 1rem; max-width: 34rem;
   }
   .status strong { color: var(--amber); font-weight: 700; }
+  .get { margin-top: 2rem; }
+  .play {
+    display: inline-block; background: var(--amber); color: var(--deep); font-weight: 700; font-size: 1.1rem;
+    text-decoration: none; padding: .85rem 1.5rem; border-radius: .5rem; min-height: 44px;
+  }
+  .play:hover { background: #E79A22; }
+  .play:focus-visible { outline: 3px solid var(--ivory); outline-offset: 3px; }
+  .get + .status { margin-top: 1.25rem; }
   .phone {
     width: min(19rem, 78vw); margin-inline: auto; border-radius: 2.4rem 2.4rem 0 0;
     border: .55rem solid #0F120F; border-bottom: 0; background: #0F120F; overflow: hidden;
@@ -152,7 +160,8 @@
       <h1>Your emergency plan, even with no signal.</h1>
       <p class="lede">Holdfast keeps offline maps, directions, first-aid cards and your family's plan
         on your phone. Set it up once at home. After that, it works with no internet and no cell service.</p>
-      <p class="status"><strong>Coming soon</strong> Free on Google Play and the App Store. Maps cover the United States.</p>
+      <p class="get"><a class="play" href="https://play.google.com/store/apps/details?id=com.evolvlabs.holdfast">Get it on Google Play</a></p>
+      <p class="status"><strong>Free on Android</strong> iPhone app coming soon to the App Store. Maps cover the United States.</p>
     </div>
     <div class="phone">
       <img src="assets/img/home-720.webp" srcset="assets/img/home-360.webp 360w, assets/img/home-720.webp 720w"
