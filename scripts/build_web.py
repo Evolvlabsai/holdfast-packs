@@ -76,5 +76,34 @@ def inline(m):
 
 html = re.sub(r"\{\{skill:([^}]+)\}\}", inline, html)
 (SITE / "index.html").write_text(html, encoding="utf-8", newline="\n")
+# Crawler files and a real 404 (without 404.html, Pages answers every path with the home page)
+ROBOTS = """User-agent: *
+Allow: /
+
+Sitemap: https://holdfastprep.com/sitemap.xml
+"""
+SITEMAP = """<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://holdfastprep.com/</loc></url>
+</urlset>
+"""
+NOT_FOUND = """<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found | Holdfast</title>
+<meta name="robots" content="noindex">
+<style>
+  body { margin: 0; min-height: 100vh; display: grid; place-content: center; gap: 1rem; padding: 16px;
+    text-align: center; background: #164622; color: #FCF3E6; font: 400 1.1rem/1.5 system-ui, sans-serif; }
+  a { color: #D88A13; font-weight: 700; }
+</style>
+</head>
+<body><h1>Page not found</h1><p><a href="/">Go to the Holdfast home page</a></p></body>
+</html>
+"""
+for name, text in (("robots.txt", ROBOTS), ("sitemap.xml", SITEMAP), ("404.html", NOT_FOUND)):
+    (SITE / name).write_text(text, encoding="utf-8", newline="\n")
 total = sum(f.stat().st_size for f in A.rglob("*") if f.is_file())
 print("assets", total // 1024, "KB; index", (SITE / "index.html").stat().st_size // 1024, "KB")
