@@ -97,13 +97,11 @@
     border-left: 4px solid var(--amber); padding: .6rem 0 .6rem 1rem; max-width: 34rem;
   }
   .status strong { color: var(--amber); font-weight: 700; }
-  .get { margin-top: 2rem; }
-  .play {
-    display: inline-block; background: var(--amber); color: var(--deep); font-weight: 700; font-size: 1.1rem;
-    text-decoration: none; padding: .85rem 1.5rem; border-radius: .5rem; min-height: 44px;
-  }
-  .play:hover { background: #E79A22; }
-  .play:focus-visible { outline: 3px solid var(--ivory); outline-offset: 3px; }
+  .get { margin-top: 1.5rem; }
+  /* Official Google Play badge, unchanged. The PNG has 41/250 clear space built in, so pull it left to line up with the text. */
+  .play { display: inline-block; margin-left: -14px; border-radius: 12px; }
+  .play img { height: 84px; width: auto; }
+  .play:focus-visible { outline: 3px solid var(--ivory); outline-offset: -8px; }
   .get + .status { margin-top: 1.25rem; }
   .phone {
     width: min(19rem, 78vw); margin-inline: auto; border-radius: 2.4rem 2.4rem 0 0;
@@ -184,7 +182,7 @@
       <h1>Your emergency plan, even with no signal.</h1>
       <p class="lede">Holdfast keeps offline maps, directions, first-aid cards and your family's plan
         on your phone. Set it up once at home. After that, it works with no internet and no cell service.</p>
-      <p class="get"><a class="play" href="https://play.google.com/store/apps/details?id=com.evolvlabs.holdfast">Get it on Google Play</a></p>
+      <p class="get"><a class="play" href="https://play.google.com/store/apps/details?id=com.evolvlabs.holdfast"><img src="assets/brand/google-play-badge.png" width="646" height="250" alt="Get it on Google Play"></a></p>
       <p class="status"><strong>Free on Android</strong> iPhone app coming soon to the App Store. Maps cover the United States.</p>
     </div>
     <div class="phone">
