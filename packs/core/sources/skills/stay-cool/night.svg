@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none" stroke="#1C1F1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>stay-cool: night</title>
+  <path class="accent tint" fill="#D88A13" fill-opacity="0.25" stroke="none" d="M44 24 C30 26 24 40 28 52 C32 64 46 70 58 64 C46 62 38 52 40 40 C41 32 46 26 50 24 C48 24 46 24 44 24 Z"/>
+  <path class="accent" stroke="#D88A13" d="M44 24 C30 26 24 40 28 52 C32 64 46 70 58 64 C46 62 38 52 40 40 C41 32 46 26 50 24 C48 24 46 24 44 24 Z"/>
+  <path class="accent thin" stroke="#D88A13" stroke-width="1.2" d="M70 30 L70 38 M66 34 L74 34 M20 80 L20 86 M17 83 L23 83 M76 66 L76 72 M73 69 L79 69"/>
+  <path d="M100 22 L200 22 L200 130 L100 130 Z"/>
+  <path d="M94 134 L206 134"/>
+  <path d="M104 26 L196 26 L196 60 L104 60 Z"/>
+  <path d="M104 52 L196 52 L196 82 L104 82 Z"/>
+  <path class="thin" stroke-width="1.2" d="M150 26 L150 52 M110 30 L122 42 M170 30 L186 46"/>
+  <path class="water" stroke="#2B7BB9" d="M64 98 Q90 92 116 100 Q140 108 168 100"/>
+  <path class="water" stroke="#2B7BB9" d="M70 114 Q96 108 122 116 Q146 124 176 116"/>
+  <path class="water thin" stroke="#2B7BB9" stroke-width="1.2" d="M190 98 L196 104 L190 110 M196 112 L202 118 L196 124"/>
+  <path d="M12 144 L228 144"/>
+</svg>

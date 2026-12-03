@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none" stroke="#1C1F1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>store-water: one gallon per person per day, for two weeks</title>
+  <path class="water tint" fill="#2B7BB9" fill-opacity="0.28" stroke="none" d="M71.2 79.6 L87.5 79.6 L87.5 94.8 L71.2 94.8 Z"/>
+  <path class="water tint" fill="#2B7BB9" fill-opacity="0.28" stroke="none" d="M94.2 79.6 L110.5 79.6 L110.5 94.8 L94.2 94.8 Z"/>
+  <path class="water tint" fill="#2B7BB9" fill-opacity="0.28" stroke="none" d="M117.2 79.6 L133.6 79.6 L133.6 94.8 L117.2 94.8 Z"/>
+  <path class="water tint" fill="#2B7BB9" fill-opacity="0.28" stroke="none" d="M140.2 79.6 L156.5 79.6 L156.5 94.8 L140.2 94.8 Z"/>
+  <path class="water tint" fill="#2B7BB9" fill-opacity="0.28" stroke="none" d="M163.2 79.6 L179.5 79.6 L179.5 94.8 L163.2 94.8 Z"/>
+  <path class="water tint" fill="#2B7BB9" fill-opacity="0.28" stroke="none" d="M186.2 79.6 L202.5 79.6 L202.5 94.8 L186.2 94.8 Z"/>
+  <path class="water tint" fill="#2B7BB9" fill-opacity="0.28" stroke="none" d="M209.2 79.6 L225.5 79.6 L225.5 94.8 L209.2 94.8 Z"/>
+  <path class="water tint" fill="#2B7BB9" fill-opacity="0.28" stroke="none" d="M71.2 123.6 L87.5 123.6 L87.5 138.8 L71.2 138.8 Z"/>
+  <path class="water tint" fill="#2B7BB9" fill-opacity="0.28" stroke="none" d="M94.2 123.6 L110.5 123.6 L110.5 138.8 L94.2 138.8 Z"/>
+  <path class="water tint" fill="#2B7BB9" fill-opacity="0.28" stroke="none" d="M117.2 123.6 L133.6 123.6 L133.6 138.8 L117.2 138.8 Z"/>
+  <path class="water tint" fill="#2B7BB9" fill-opacity="0.28" stroke="none" d="M140.2 123.6 L156.5 123.6 L156.5 138.8 L140.2 138.8 Z"/>
+  <path class="water tint" fill="#2B7BB9" fill-opacity="0.28" stroke="none" d="M163.2 123.6 L179.5 123.6 L179.5 138.8 L163.2 138.8 Z"/>
+  <path class="water tint" fill="#2B7BB9" fill-opacity="0.28" stroke="none" d="M186.2 123.6 L202.5 123.6 L202.5 138.8 L186.2 138.8 Z"/>
+  <path class="water tint" fill="#2B7BB9" fill-opacity="0.28" stroke="none" d="M209.2 123.6 L225.5 123.6 L225.5 138.8 L209.2 138.8 Z"/>
+  <path d="M23 48 C23 41.9 27.9 37 34 37 C40.1 37 45 41.9 45 48 C45 54.1 40.1 59 34 59 C27.9 59 23 54.1 23 48 Z"/>
+  <path d="M16 96 L16 78 Q16 64 30 64 L38 64 Q52 64 52 78 L52 96 M25 80 L25 140 M43 80 L43 140 M34 100 L34 140"/>
+  <path d="M70 96 L70 77.4 Q70 74.8 75.6 73.2 L76.7 69.5 L82 69.5 L83.1 73.2 Q88.7 74.8 88.7 77.4 L88.7 96 Z"/>
+  <path class="thin" stroke-width="1.2" d="M84 73.7 Q92.6 73.7 88.7 80.6"/>
+  <path d="M93 96 L93 77.4 Q93 74.8 98.6 73.2 L99.7 69.5 L105 69.5 L106.1 73.2 Q111.7 74.8 111.7 77.4 L111.7 96 Z"/>
+  <path class="thin" stroke-width="1.2" d="M107 73.7 Q115.6 73.7 111.7 80.6"/>
+  <path d="M116 96 L116 77.4 Q116 74.8 121.6 73.2 L122.7 69.5 L128 69.5 L129.1 73.2 Q134.7 74.8 134.7 77.4 L134.7 96 Z"/>
+  <path class="thin" stroke-width="1.2" d="M130 73.7 Q138.6 73.7 134.7 80.6"/>
+  <path d="M139 96 L139 77.4 Q139 74.8 144.6 73.2 L145.7 69.5 L151 69.5 L152.1 73.2 Q157.7 74.8 157.7 77.4 L157.7 96 Z"/>
+  <path class="thin" stroke-width="1.2" d="M153 73.7 Q161.6 73.7 157.7 80.6"/>
+  <path d="M162 96 L162 77.4 Q162 74.8 167.6 73.2 L168.7 69.5 L174 69.5 L175.1 73.2 Q180.7 74.8 180.7 77.4 L180.7 96 Z"/>
+  <path class="thin" stroke-width="1.2" d="M176 73.7 Q184.6 73.7 180.7 80.6"/>
+  <path d="M185 96 L185 77.4 Q185 74.8 190.6 73.2 L191.7 69.5 L197 69.5 L198.1 73.2 Q203.7 74.8 203.7 77.4 L203.7 96 Z"/>
+  <path class="thin" stroke-width="1.2" d="M199 73.7 Q207.6 73.7 203.7 80.6"/>
+  <path d="M208 96 L208 77.4 Q208 74.8 213.6 73.2 L214.7 69.5 L220 69.5 L221.1 73.2 Q226.7 74.8 226.7 77.4 L226.7 96 Z"/>
+  <path class="thin" stroke-width="1.2" d="M222 73.7 Q230.6 73.7 226.7 80.6"/>
+  <path d="M70 140 L70 121.4 Q70 118.8 75.6 117.2 L76.7 113.5 L82 113.5 L83.1 117.2 Q88.7 118.8 88.7 121.4 L88.7 140 Z"/>
+  <path class="thin" stroke-width="1.2" d="M84 117.7 Q92.6 117.7 88.7 124.6"/>
+  <path d="M93 140 L93 121.4 Q93 118.8 98.6 117.2 L99.7 113.5 L105 113.5 L106.1 117.2 Q111.7 118.8 111.7 121.4 L111.7 140 Z"/>
+  <path class="thin" stroke-width="1.2" d="M107 117.7 Q115.6 117.7 111.7 124.6"/>
+  <path d="M116 140 L116 121.4 Q116 118.8 121.6 117.2 L122.7 113.5 L128 113.5 L129.1 117.2 Q134.7 118.8 134.7 121.4 L134.7 140 Z"/>
+  <path class="thin" stroke-width="1.2" d="M130 117.7 Q138.6 117.7 134.7 124.6"/>
+  <path d="M139 140 L139 121.4 Q139 118.8 144.6 117.2 L145.7 113.5 L151 113.5 L152.1 117.2 Q157.7 118.8 157.7 121.4 L157.7 140 Z"/>
+  <path class="thin" stroke-width="1.2" d="M153 117.7 Q161.6 117.7 157.7 124.6"/>
+  <path d="M162 140 L162 121.4 Q162 118.8 167.6 117.2 L168.7 113.5 L174 113.5 L175.1 117.2 Q180.7 118.8 180.7 121.4 L180.7 140 Z"/>
+  <path class="thin" stroke-width="1.2" d="M176 117.7 Q184.6 117.7 180.7 124.6"/>
+  <path d="M185 140 L185 121.4 Q185 118.8 190.6 117.2 L191.7 113.5 L197 113.5 L198.1 117.2 Q203.7 118.8 203.7 121.4 L203.7 140 Z"/>
+  <path class="thin" stroke-width="1.2" d="M199 117.7 Q207.6 117.7 203.7 124.6"/>
+  <path d="M208 140 L208 121.4 Q208 118.8 213.6 117.2 L214.7 113.5 L220 113.5 L221.1 117.2 Q226.7 118.8 226.7 121.4 L226.7 140 Z"/>
+  <path class="thin" stroke-width="1.2" d="M222 117.7 Q230.6 117.7 226.7 124.6"/>
+  <path class="thin" stroke-width="1.2" d="M64 100 L228 100"/>
+  <path d="M12 140 L228 140"/>
+  <path class="accent thin" stroke="#D88A13" stroke-width="1.2" d="M64 18 L64 26 M228 18 L228 26 M64 22 L228 22"/>
+</svg>

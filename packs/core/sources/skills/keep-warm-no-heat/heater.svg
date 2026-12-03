@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none" stroke="#1C1F1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>keep-warm-no-heat: heater</title>
+  <path class="accent tint" fill="#D88A13" fill-opacity="0.28" stroke="none" d="M18 112 C18 94.3 31.4 80 48 80 C64.6 80 78 94.3 78 112 C78 129.7 64.6 144 48 144 C31.4 144 18 129.7 18 112 Z"/>
+  <path d="M36 88 L60 88 Q64 88 64 92 L64 136 Q64 140 60 140 L36 140 Q32 140 32 136 L32 92 Q32 88 36 88 Z"/>
+  <path class="accent" stroke="#D88A13" d="M38 98 L58 98 M38 106 L58 106 M38 114 L58 114 M38 122 L58 122"/>
+  <path d="M36 140 L34 144 M60 140 L62 144"/>
+  <path d="M45.5 132 C45.5 130.6 46.6 129.5 48 129.5 C49.4 129.5 50.5 130.6 50.5 132 C50.5 133.4 49.4 134.5 48 134.5 C46.6 134.5 45.5 133.4 45.5 132 Z"/>
+  <path d="M160 110 L160 80 Q160 74 166 74 L210 74 Q216 74 216 80 L216 110"/>
+  <path d="M150 100 Q150 94 156 94 L160 94 L160 130 L150 130 Z"/>
+  <path d="M216 94 L220 94 Q226 94 226 100 L226 130 L216 130 Z"/>
+  <path d="M160 110 L216 110 L216 130 L160 130"/>
+  <path d="M154 130 L154 144 M222 130 L222 144"/>
+  <path class="thin" stroke-width="1.2" d="M188 76 L188 108"/>
+  <path class="accent" stroke="#D88A13" d="M72 70 L144 70"/>
+  <path class="accent" stroke="#D88A13" d="M72 62 L72 78 M144 62 L144 78"/>
+  <path class="accent" stroke="#D88A13" d="M78 66 L72 70 L78 74 M138 66 L144 70 L138 74"/>
+  <path class="accent" stroke="#D88A13" d="M96 66 L96 74 M120 66 L120 74"/>
+  <path class="accent thin" stroke="#D88A13" stroke-width="1.2" d="M72 84 L72 140 M144 84 L144 140"/>
+  <path d="M12 144 L228 144"/>
+</svg>

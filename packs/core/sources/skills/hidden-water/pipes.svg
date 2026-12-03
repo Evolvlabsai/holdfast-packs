@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none" stroke="#1C1F1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>hidden-water: close the main valve, open the top faucet, drain the bottom one</title>
+  <path class="water tint" fill="#2B7BB9" fill-opacity="0.28" stroke="none" d="M104 127.2 L132 127.2 L130 133 Q129 135 126 135 L110 135 Q107 135 106 133 Z"/>
+  <path d="M30 60 L120 14 L210 60 M40 56 L40 136 M200 56 L200 136"/>
+  <path class="thin" stroke-width="1.2" d="M40 94 L200 94"/>
+  <path d="M12 136 L228 136"/>
+  <path d="M12 150 L150 150 L150 48 L132 48 L132 56"/>
+  <path d="M150 112 L118 112 L118 118"/>
+  <path class="accent" stroke="#D88A13" stroke-width="4" d="M26 139 L26 161"/>
+  <path class="accent solid" fill="#D88A13" stroke="none" d="M23 150 C23 148.3 24.3 147 26 147 C27.7 147 29 148.3 29 150 C29 151.7 27.7 153 26 153 C24.3 153 23 151.7 23 150 Z"/>
+  <path stroke-width="3.5" d="M126 56 L138 56"/>
+  <path class="accent thin" stroke="#D88A13" stroke-width="1.2" d="M132 80 L132 79 L132 78 L132 77 L132 76 L132 75 L132 74 L132 73 L132 72 L132 71 L132 70 L132 69 L132 68 L132 67 L132 66 L132 65 L132 64 L132 63 L132 62 M132 62 L134.9 67.3 M132 62 L129.1 67.3"/>
+  <path stroke-width="3.5" d="M124 44 L140 44 M132 44 L132 48"/>
+  <path stroke-width="3.5" d="M112 118 L124 118"/>
+  <path class="water" stroke="#2B7BB9" d="M118 120 C120 121.3 116 122.7 118 124"/>
+  <path d="M100 122 L136 122 M103 122 L106 132 Q107 135 110 135 L126 135 Q129 135 130 132 L133 122"/>
+  <path class="water" stroke="#2B7BB9" d="M105 127.2 L131 127.2"/>
+  <path d="M100 128 L94 128 M136 128 L142 128"/>
+  <path class="thin" stroke-width="1.2" d="M62 66 L84 66 L84 84 L62 84 Z M73 66 L73 84 M62 75 L84 75"/>
+  <path class="thin" stroke-width="1.2" d="M170 106 L188 106 L188 136 L170 136 Z"/>
+</svg>

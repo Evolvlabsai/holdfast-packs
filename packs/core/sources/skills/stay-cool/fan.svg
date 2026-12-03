@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none" stroke="#1C1F1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>stay-cool: fan</title>
+  <path d="M44 64 C44 41.9 61.9 24 84 24 C106.1 24 124 41.9 124 64 C124 86.1 106.1 104 84 104 C61.9 104 44 86.1 44 64 Z"/>
+  <path class="thin" stroke-width="1.2" d="M50 64 C50 45.2 65.2 30 84 30 C102.8 30 118 45.2 118 64 C118 82.8 102.8 98 84 98 C65.2 98 50 82.8 50 64 Z"/>
+  <path class="tint" fill="#1C1F1A" fill-opacity="0.14" stroke="none" d="M89.2 61 Q100.9 49.9 111.8 52.8 Q120 64 114.4 73.9 L89.2 67 Z"/>
+  <path d="M89.2 61 Q100.9 49.9 111.8 52.8 Q120 64 114.4 73.9 L89.2 67"/>
+  <path class="tint" fill="#1C1F1A" fill-opacity="0.14" stroke="none" d="M84 70 Q87.8 85.7 79.8 93.7 Q66 95.2 60.2 85.4 L78.8 67 Z"/>
+  <path d="M84 70 Q87.8 85.7 79.8 93.7 Q66 95.2 60.2 85.4 L78.8 67"/>
+  <path class="tint" fill="#1C1F1A" fill-opacity="0.14" stroke="none" d="M78.8 61 Q63.3 56.5 60.4 45.5 Q66 32.8 77.3 32.7 L84 58 Z"/>
+  <path d="M78.8 61 Q63.3 56.5 60.4 45.5 Q66 32.8 77.3 32.7 L84 58"/>
+  <path d="M78 64 C78 60.7 80.7 58 84 58 C87.3 58 90 60.7 90 64 C90 67.3 87.3 70 84 70 C80.7 70 78 67.3 78 64 Z"/>
+  <path d="M84 104 L84 132 M54 140 Q54 132 64 132 L104 132 Q114 132 114 140 Z"/>
+  <path class="accent thin" stroke="#D88A13" stroke-width="1.2" d="M136 40 Q140 34 136 28 Q132 22 136 16 M146 50 Q150 44 146 38 Q142 32 146 26"/>
+  <path class="accent tint" fill="#D88A13" fill-opacity="0.25" stroke="none" d="M181 30 L187 30 L187 112 L181 112 Z"/>
+  <path d="M176 112 L176 26 C176 14 192 14 192 26 L192 112"/>
+  <path d="M176 112 C166 118 168 136 184 136 C200 136 202 118 192 112"/>
+  <path class="accent solid" fill="#D88A13" stroke="none" d="M176 124 C176 119.6 179.6 116 184 116 C188.4 116 192 119.6 192 124 C192 128.4 188.4 132 184 132 C179.6 132 176 128.4 176 124 Z"/>
+  <path class="accent" stroke="#D88A13" d="M184 116 L184 30"/>
+  <path class="thin" stroke-width="1.2" d="M194 36 L200 36 M194 48 L200 48 M194 60 L200 60 M194 72 L200 72 M194 84 L200 84 M194 96 L200 96 M194 108 L200 108"/>
+  <path d="M12 144 L228 144"/>
+</svg>

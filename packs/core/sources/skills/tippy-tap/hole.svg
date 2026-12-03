@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none" stroke="#1C1F1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>tippy-tap: hole</title>
+  <path class="tint" fill="#1C1F1A" fill-opacity="0.14" stroke="none" d="M55 145 C55 142.8 78.3 141 107 141 C135.7 141 159 142.8 159 145 C159 147.2 135.7 149 107 149 C78.3 149 55 147.2 55 145 Z"/>
+  <path class="tint" fill="#1C1F1A" fill-opacity="0.14" stroke="none" d="M132 54 L150 54 L150 142 L132 142 Z"/>
+  <path d="M68 52 L146 52 Q152 52 152 58 L152 138 Q152 144 146 144 L68 144 Q62 144 62 138 L62 58 Q62 52 68 52 Z"/>
+  <path d="M124 52 L124 42 L144 42 L144 52"/>
+  <path d="M120 42 L120 34 Q120 32 122 32 L146 32 Q148 32 148 34 L148 42 Z"/>
+  <path d="M70 52 L70 36 Q70 30 76 30 L104 30 Q110 30 110 36 L110 52"/>
+  <path class="thin" stroke-width="1.2" d="M80 52 L80 40 L100 40 L100 52"/>
+  <path class="thin" stroke-width="1.2" d="M72 82 L142 82 M72 112 L142 112"/>
+  <path class="solid" fill="#1C1F1A" stroke="none" d="M148.4 64 C148.4 62.6 149.6 61.4 151 61.4 C152.4 61.4 153.6 62.6 153.6 64 C153.6 65.4 152.4 66.6 151 66.6 C149.6 66.6 148.4 65.4 148.4 64 Z"/>
+  <path class="accent thin" stroke="#D88A13" stroke-width="1.2" d="M144 64 C144 60.1 147.1 57 151 57 C154.9 57 158 60.1 158 64 C158 67.9 154.9 71 151 71 C147.1 71 144 67.9 144 64 Z"/>
+  <path d="M156 64 L192 64 M192 57 L192 71"/>
+  <path class="accent" stroke="#D88A13" d="M156 64 L166 64"/>
+  <path class="accent thin" stroke="#D88A13" stroke-width="1.2" d="M160 55 L162 59 M168 54 L167 59 M160 73 L162 69 M168 74 L167 69"/>
+  <path d="M178 60 Q186 58 192 76 L210 126"/>
+  <path d="M178 68 Q182 72 184 82 L194 132"/>
+  <path class="solid" fill="#1C1F1A" stroke="none" d="M184.8 79 C184.8 77.8 185.8 76.8 187 76.8 C188.2 76.8 189.2 77.8 189.2 79 C189.2 80.2 188.2 81.2 187 81.2 C185.8 81.2 184.8 80.2 184.8 79 Z"/>
+  <path d="M12 144 L228 144"/>
+  <path class="thin" stroke-width="1.2" d="M20 144 L10 160 M54 144 L44 160 M88 144 L78 160 M122 144 L112 160 M156 144 L146 160 M190 144 L180 160 M224 144 L214 160"/>
+</svg>

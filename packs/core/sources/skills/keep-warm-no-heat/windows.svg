@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none" stroke="#1C1F1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>keep-warm-no-heat: windows</title>
+  <path class="tint" fill="#1C1F1A" fill-opacity="0.14" stroke="none" d="M8 8 L116 8 L116 152 L8 152 Z"/>
+  <path class="tint" fill="#1C1F1A" fill-opacity="0.14" stroke="none" d="M24 40 L100 40 L100 120 Q88 124 76 120 Q62 116 48 120 Q36 124 24 120 Z"/>
+  <path class="accent tint" fill="#D88A13" fill-opacity="0.28" stroke="none" d="M150 44 L210 44 L210 116 L150 116 Z"/>
+  <path d="M20 38 L104 38"/>
+  <path d="M24 40 L100 40 L100 120 Q88 124 76 120 Q62 116 48 120 Q36 124 24 120 Z"/>
+  <path class="thin" stroke-width="1.2" d="M42 42 Q38 80 44 118 M80 42 Q86 80 80 118"/>
+  <path class="solid" fill="#1C1F1A" stroke="none" d="M42 14 C30 16 30 34 44 34 C36 30 36 20 42 14 Z"/>
+  <path class="thin" stroke-width="1.2" d="M64 20 L66 20 M88 16 L90 16 M78 28 L80 28"/>
+  <path d="M152 44 L208 44 Q210 44 210 46 L210 114 Q210 116 208 116 L152 116 Q150 116 150 114 L150 46 Q150 44 152 44 Z"/>
+  <path class="thin" stroke-width="1.2" d="M180 44 L180 116 M150 80 L210 80"/>
+  <path class="accent" stroke="#D88A13" d="M189 60 C189 56.1 192.1 53 196 53 C199.9 53 203 56.1 203 60 C203 63.9 199.9 67 196 67 C192.1 67 189 63.9 189 60 Z"/>
+  <path class="accent" stroke="#D88A13" d="M196 47 L196 50 M196 70 L196 73 M183 60 L186 60"/>
+  <path class="accent" stroke="#D88A13" d="M170 124 L162 142 M186 124 L184 142 M202 124 L206 142"/>
+  <path d="M140 38 L220 38"/>
+  <path d="M146 40 Q140 80 146 124 L136 124 Q130 80 136 40 Z"/>
+  <path d="M214 40 Q220 80 214 124 L224 124 Q230 80 224 40 Z"/>
+</svg>

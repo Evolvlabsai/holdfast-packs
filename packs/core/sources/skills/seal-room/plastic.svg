@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none" stroke="#1C1F1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>seal-room: tape plastic over the window</title>
+  <path class="water tint" fill="#2B7BB9" fill-opacity="0.25" stroke="none" d="M44 22 L172 22 L172 138 L44 138 Z"/>
+  <path d="M58 34 L158 34 L158 126 L58 126 Z M58 80 L158 80 M108 34 L108 126"/>
+  <path class="thin" stroke-width="1.2" d="M52 30 C80 50 90 40 120 60 M140 30 C150 70 130 90 164 132 M60 130 C80 110 100 120 120 100"/>
+  <path class="accent" stroke="#D88A13" d="M40 18 L176 18 L176 28 L40 28 Z M40 132 L176 132 L176 142 L40 142 Z M40 18 L50 18 L50 142 L40 142 Z M166 18 L176 18 L176 142 L166 142 Z"/>
+  <path d="M192 118 C192 109.2 199.2 102 208 102 C216.8 102 224 109.2 224 118 C224 126.8 216.8 134 208 134 C199.2 134 192 126.8 192 118 Z M201 118 C201 114.1 204.1 111 208 111 C211.9 111 215 114.1 215 118 C215 121.9 211.9 125 208 125 C204.1 125 201 121.9 201 118 Z"/>
+  <path d="M208 102 L176 102"/>
+</svg>

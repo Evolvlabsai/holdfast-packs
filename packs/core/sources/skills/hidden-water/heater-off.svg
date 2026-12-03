@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none" stroke="#1C1F1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>hidden-water: turn off the water heater's power or gas</title>
+  <path class="accent tint" fill="#D88A13" fill-opacity="0.28" stroke="none" d="M160 70 C150 60 154 48 162 38 C163 48 172 50 170 62 C176 58 176 52 175 48 C184 58 182 72 170 78 C164 80 160 76 160 70 Z"/>
+  <path d="M66 22 L110 22 Q120 22 120 32 L120 128 Q120 138 110 138 L66 138 Q56 138 56 128 L56 32 Q56 22 66 22 Z"/>
+  <path class="thin" stroke-width="1.2" d="M62 32 L62 128"/>
+  <path class="thin" stroke-width="1.2" d="M57 36 C57 38.8 70.9 41 88 41 C105.1 41 119 38.8 119 36"/>
+  <path class="thin" stroke-width="1.2" d="M57 124 C57 126.8 70.9 129 88 129 C105.1 129 119 126.8 119 124"/>
+  <path d="M76 22 L76 6 M100 22 L100 6"/>
+  <path d="M79 104 L97 104 Q100 104 100 107 L100 119 Q100 122 97 122 L79 122 Q76 122 76 119 L76 107 Q76 104 79 104 Z"/>
+  <path class="thin" stroke-width="1.2" d="M83 113 C83 110.2 85.2 108 88 108 C90.8 108 93 110.2 93 113 C93 115.8 90.8 118 88 118 C85.2 118 83 115.8 83 113 Z"/>
+  <path class="thin" stroke-width="1.2" d="M86 108 L90 118"/>
+  <path d="M64 138 L60 146 M112 138 L116 146"/>
+  <path d="M12 144 L228 144"/>
+  <path class="thin" stroke-width="1.2" d="M30 151 L26 159 M70 151 L66 159 M110 151 L106 159 M150 151 L146 159 M190 151 L186 159 M12 151 L228 151"/>
+  <path class="accent" stroke="#D88A13" d="M160 70 C150 60 154 48 162 38 C163 48 172 50 170 62 C176 58 176 52 175 48 C184 58 182 72 170 78 C164 80 160 76 160 70 Z"/>
+  <path class="accent" stroke="#D88A13" d="M212 36 L198 60 L208 60 L200 82 L220 54 L209 54 L216 36 Z"/>
+  <path stroke-width="3.5" d="M145 37 L189 81 M189 37 L145 81 M186 37 L230 81 M230 37 L186 81"/>
+  <path d="M187 98 L187 98 Q192 98 192 103 L192 127 Q192 132 187 132 L187 132 Q182 132 182 127 L182 103 Q182 98 187 98 Z"/>
+  <path d="M180 134 C180 130.1 183.1 127 187 127 C190.9 127 194 130.1 194 134 C194 137.9 190.9 141 187 141 C183.1 141 180 137.9 180 134 Z"/>
+  <path class="water solid" fill="#2B7BB9" stroke="none" d="M183 134 C183 131.8 184.8 130 187 130 C189.2 130 191 131.8 191 134 C191 136.2 189.2 138 187 138 C184.8 138 183 136.2 183 134 Z"/>
+  <path class="water" stroke="#2B7BB9" stroke-width="3" d="M187 128 L187 118"/>
+  <path class="thin" stroke-width="1.2" d="M196 106 L200 106 M196 114 L200 114 M196 122 L200 122"/>
+</svg>

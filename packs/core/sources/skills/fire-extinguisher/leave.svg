@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none" stroke="#1C1F1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>fire-extinguisher: leave</title>
+  <path class="tint" fill="#1C1F1A" fill-opacity="0.14" stroke="none" d="M150 42 L162 42 L162 144 L150 144 Z"/>
+  <path class="accent tint" fill="#D88A13" fill-opacity="0.28" stroke="none" d="M156 102 C153.6 118.8 150 129.3 150 137.7 C150 142.7 152.7 144 156 144 C159.3 144 162 142.7 162 137.7 C162 129.3 158.4 118.8 156 102 Z"/>
+  <path class="accent" stroke="#D88A13" d="M156 114 C154.4 126 152 133.5 152 139.5 C152 143.1 153.8 144 156 144 C158.2 144 160 143.1 160 139.5 C160 133.5 157.6 126 156 114 Z"/>
+  <path d="M96 144 L96 36 L168 36 L168 144"/>
+  <path d="M102 144 L102 42 L162 42 L162 144"/>
+  <path d="M102 42 L150 46 L150 148 L102 144 Z"/>
+  <path class="thin" stroke-width="1.2" d="M110 54 L142 56 L142 92 L110 91 Z M110 102 L142 103 L142 138 L110 137 Z"/>
+  <path d="M140.5 98 C140.5 96.6 141.6 95.5 143 95.5 C144.4 95.5 145.5 96.6 145.5 98 C145.5 99.4 144.4 100.5 143 100.5 C141.6 100.5 140.5 99.4 140.5 98 Z"/>
+  <path class="thin" stroke-width="1.2" d="M164 30 C170 22 162 16 168 8 M156 30 C150 22 158 16 152 8"/>
+  <path d="M190 84 C186 72 172 66 160 72 M165.9 68.2 L160 72 L166.4 74.9"/>
+  <path d="M82 96 L22 96 M30.8 91.2 L22 96 L30.8 100.8"/>
+  <path d="M12 144 L228 144"/>
+</svg>

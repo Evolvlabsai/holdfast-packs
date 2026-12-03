@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none" stroke="#1C1F1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>make-water-safe: pour water back and forth between two clean containers</title>
+  <path class="water tint" fill="#2B7BB9" fill-opacity="0.28" stroke="none" d="M42 50 L99 56 L100 70 L44 66 Z"/>
+  <path class="water tint" fill="#2B7BB9" fill-opacity="0.28" stroke="none" d="M100 118 L172 118 L169 134 Q168 138 164 138 L108 138 Q104 138 103 134 Z"/>
+  <path d="M98 40 L40 26 L44 66 L100 70"/>
+  <path class="water" stroke="#2B7BB9" stroke-width="4" d="M100 70 Q116 80 122 112"/>
+  <path d="M96 104 L102 136 Q103 140 108 140 L164 140 Q169 140 170 136 L176 104"/>
+  <path d="M92 104 L180 104"/>
+  <path class="water" stroke="#2B7BB9" d="M100 118 L172 118"/>
+  <path class="water thin" stroke="#2B7BB9" stroke-width="1.2" d="M112 112 L108 106 M132 112 L136 106 M116 124 Q122 120 128 124"/>
+  <path class="accent" stroke="#D88A13" stroke-width="3" d="M196 120 Q222 80 196 40 M196 40 L196 52 M196 40 L206 46"/>
+  <path class="accent" stroke="#D88A13" stroke-width="3" d="M30 76 Q12 104 40 132 M40 132 L28 130 M40 132 L38 120"/>
+  <path d="M12 140 L228 140"/>
+</svg>

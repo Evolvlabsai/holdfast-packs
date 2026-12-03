@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none" stroke="#1C1F1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>make-water-safe: a hanging bag filter, then plain bleach in the clean jug</title>
+  <path class="tint" fill="#1C1F1A" fill-opacity="0.2" stroke="none" d="M39 48 L81 48 L84 80 Q60 96 36 80 Z"/>
+  <path class="water tint" fill="#2B7BB9" fill-opacity="0.28" stroke="none" d="M130 138 L170 138 L170 148 Q170 150 168 150 L132 150 Q130 150 130 148 Z"/>
+  <path d="M16 20 L140 20"/>
+  <path class="thin" stroke-width="1.2" d="M48 30 L60 20 L72 30"/>
+  <path d="M40 30 L80 30 L84 80 Q60 96 36 80 Z"/>
+  <path class="thin" stroke-width="1.2" d="M39 48 L81 48"/>
+  <path d="M60 88 Q60 112 84 112"/>
+  <path d="M84 102 L124 102 L124 122 L84 122 Z"/>
+  <path class="thin" stroke-width="1.2" d="M92 102 L92 122 M100 102 L100 122 M108 102 L108 122 M116 102 L116 122"/>
+  <path d="M124 112 Q150 112 150 124"/>
+  <path d="M144 124 L144 128 L136 128 Q128 128 128 136 L128 148 Q128 152 132 152 L168 152 Q172 152 172 148 L172 136 Q172 128 164 128 L156 128 L156 124"/>
+  <path class="water" stroke="#2B7BB9" d="M130 138 L170 138"/>
+  <path class="accent" stroke="#D88A13" stroke-width="4" d="M180 132 L196 132 M188 124 L188 140"/>
+  <path d="M204 152 L204 120 Q204 114 210 113 L212 112 L212 104 L220 104 L220 112 L222 113 Q228 114 228 120 L228 152 Z"/>
+  <path class="thin" stroke-width="1.2" d="M208 128 L224 128 L224 144 L208 144 Z"/>
+  <path d="M12 152 L228 152"/>
+</svg>
