@@ -1,7 +1,7 @@
 {
   "_comment": "The signed pack catalog. The app installs nothing that is not listed here. Packs whose url contains 'PLACEHOLDER' and whose sha256 is 64 zeros have not been built or hosted yet: they are listed so the Packs screen can show them, and the app's checksum check makes every download from them fail, which is the intended safe behavior. scripts/validate_manifest.py names every one of them. Do not hand-edit size or sha256; use scripts/update_manifest.py.",
   "schema": 1,
-  "published": "2026-12-07T21:08:38Z",
+  "published": "2026-12-08T22:30:16Z",
   "minAppVersion": "0.1.0",
   "packs": [
     {
@@ -9,18 +9,18 @@
       "name": "Core",
       "group": "essentials",
       "region": "US-MD",
-      "version": "2026.11.17",
-      "published": "2026-11-16",
+      "version": "2026.12.08",
+      "published": "2026-12-08",
       "format": "hfdb",
-      "size": 360448,
-      "sha256": "404e06af3dbc46b7d53970ebcc7f1d063db1f3471e6bca3c1b95ed6e9ac0b09e",
-      "url": "https://github.com/Evolvlabsai/holdfast-packs/releases/download/packs-2026.11.17/core.hfdb",
+      "size": 569344,
+      "sha256": "c50bedb252bc7c2a688d4cc40c8954479ab1baa2cb3f32e5722abd3eceede66f",
+      "url": "https://github.com/Evolvlabsai/holdfast-packs/releases/download/packs-2026.12.08/core.hfdb",
       "mirrors": [],
       "required": true,
       "staleAfterDays": 7,
       "license": "CC BY-NC 4.0 (Holdfast's own writing); underlying sources public domain",
       "attribution": "Written in-house from FEMA, CDC, NOAA and American Red Cross guidance",
-      "changes": "Twelve survival skills with step-by-step drawings, from a water-jug lantern to staying warm without power.",
+      "changes": "Fourteen new survival skills with drawings: tarp knots, hidden water, storing water, fire extinguishers, a solar oven, a haybox cooker, a tippy tap, a bucket washer, staying cool, ground signals, a debris hut, sealing a room, making water safe and keeping warm with no heat.",
       "minAppVersion": "0.1.0",
       "description": "Quick cards, checklists, plan vault, radio frequencies"
     },
