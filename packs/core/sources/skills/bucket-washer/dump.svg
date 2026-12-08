@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none" stroke="#1C1F1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>bucket-washer: dump</title>
+  <path d="M24.9 109.1 C22.2 107.2 27.7 94.7 37.2 81.1 C46.8 67.5 56.7 58 59.4 59.9 C62.1 61.8 56.6 74.3 47.1 87.9 C37.5 101.5 27.6 111 24.9 109.1 Z M24.9 109.1 L68.8 133.7 M59.4 59.9 L97.4 92.7 M68.8 133.7 C72 136 100.7 95 97.4 92.7"/>
+  <path class="thin" stroke-width="1.2" d="M24.9 109.1 Q17.6 67.3 59.4 59.9"/>
+  <path class="water" stroke="#2B7BB9" d="M59.4 59.9 Q77.4 55.9 81.4 79.9 L83.4 140"/>
+  <path class="water tint" fill="#2B7BB9" fill-opacity="0.25" stroke="none" d="M63.4 144 C63.4 142.3 73.2 141 85.4 141 C97.5 141 107.4 142.3 107.4 144 C107.4 145.7 97.5 147 85.4 147 C73.2 147 63.4 145.7 63.4 144 Z"/>
+  <path class="water thin" stroke="#2B7BB9" stroke-width="1.2" d="M69.4 136 L65.4 132 M99.4 136 L103.4 132 M93.4 130 L95.4 126"/>
+  <path class="accent" stroke="#D88A13" d="M112 120 L176 120 M118 114 L112 120 L118 126 M170 114 L176 120 L170 126"/>
+  <path class="accent thin" stroke="#D88A13" stroke-width="1.2" d="M122 120 L126 120"/>
+  <path class="tint" fill="#1C1F1A" fill-opacity="0.14" stroke="none" d="M178 120 L214 120 L214 144 L178 144 Z"/>
+  <path d="M178 120 L214 120 L214 144 M178 120 L178 144"/>
+  <path class="thin" stroke-width="1.2" d="M178 128 L214 128 M178 136 L214 136 M190 120 L190 128 M204 120 L204 128 M196 128 L196 136 M184 136 L184 144 M208 136 L208 144"/>
+  <path d="M182 120 L182 86 M210 120 L210 86 M172 90 L196 74 L220 90"/>
+  <path d="M196 86 L196 100 M190 100 L202 100 L200 108 L192 108 Z"/>
+  <path class="water" stroke="#2B7BB9" d="M150 98 Q164 94 176 98 M210 98 Q220 94 230 98"/>
+  <path class="water thin" stroke="#2B7BB9" stroke-width="1.2" d="M152 106 Q166 102 176 106 M212 106 Q222 102 230 106"/>
+  <path d="M12 144 L178 144 M214 144 L228 144"/>
+  <path class="thin" stroke-width="1.2" d="M20 144 L10 160 M54 144 L44 160 M88 144 L78 160 M122 144 L112 160 M156 144 L146 160 M190 144 L180 160 M224 144 L214 160"/>
+</svg>

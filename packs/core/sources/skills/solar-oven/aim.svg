@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none" stroke="#1C1F1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>solar-oven: aim</title>
+  <path class="tint" fill="#1C1F1A" fill-opacity="0.14" stroke="none" d="M84 140 C84 137 100 134.5 128 134.5 C156 134.5 172 137 172 140 C172 143 156 145.5 128 145.5 C100 145.5 84 143 84 140 Z"/>
+  <path class="thin" stroke-width="1.2" d="M36 86 Q120 -26 204 86"/>
+  <path class="accent thin" stroke="#D88A13" stroke-width="1.2" d="M27 86 C27 81 31 77 36 77 C41 77 45 81 45 86 C45 91 41 95 36 95 C31 95 27 91 27 86 Z"/>
+  <path class="accent tint" fill="#D88A13" fill-opacity="0.28" stroke="none" d="M108 30 C108 23.4 113.4 18 120 18 C126.6 18 132 23.4 132 30 C132 36.6 126.6 42 120 42 C113.4 42 108 36.6 108 30 Z"/>
+  <path class="accent" stroke="#D88A13" d="M108 30 C108 23.4 113.4 18 120 18 C126.6 18 132 23.4 132 30 C132 36.6 126.6 42 120 42 C113.4 42 108 36.6 108 30 Z M120 10 L120 4 M140 30 L146 30 M100 30 L94 30 M106 16 L102 12 M134 16 L138 12"/>
+  <path class="accent thin" stroke="#D88A13" stroke-width="1.2" d="M195 86 C195 81 199 77 204 77 C209 77 213 81 213 86 C213 91 209 95 204 95 C199 95 195 91 195 86 Z"/>
+  <path class="thin" stroke-width="1.2" d="M166.1 56.9 L172 58 L169.7 52.4"/>
+  <path d="M100 112 L148 112 L148 136 L100 136 Z"/>
+  <path d="M100 112 L114 102 L162 102 L148 112"/>
+  <path d="M148 136 L162 126 L162 102"/>
+  <path d="M114 102 L122 74 L170 74 L162 102"/>
+  <path class="thin" stroke-width="1.2" d="M132 80 L128 96 M148 80 L144 96"/>
+  <path d="M70 128 C70 150 186 150 186 128 M189.8 135 L186 128 L182.2 135"/>
+  <path d="M12 144 L64 144"/>
+  <path d="M192 144 L228 144"/>
+</svg>

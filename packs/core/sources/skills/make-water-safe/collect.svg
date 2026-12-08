@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none" stroke="#1C1F1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>make-water-safe: take clear water, not water with fuel in it</title>
+  <path class="water tint" fill="#2B7BB9" fill-opacity="0.28" stroke="none" d="M42 102 L88 102 L84 132 L46 132 Z"/>
+  <path class="water tint" fill="#2B7BB9" fill-opacity="0.28" stroke="none" d="M125 128 C125 123.6 142.9 120 165 120 C187.1 120 205 123.6 205 128 C205 132.4 187.1 136 165 136 C142.9 136 125 132.4 125 128 Z"/>
+  <path d="M40 92 L46 134 L84 134 L90 92"/>
+  <path d="M37 92 L93 92"/>
+  <path class="thin" stroke-width="1.2" d="M41 94 Q65 58 89 94"/>
+  <path class="water" stroke="#2B7BB9" d="M42 102 L88 102"/>
+  <path class="water thin" stroke="#2B7BB9" stroke-width="1.2" d="M52 112 L60 112 M68 120 L78 120"/>
+  <path class="accent" stroke="#D88A13" stroke-width="4" d="M52 40 L62 50 L82 28"/>
+  <path d="M125 128 C125 123.6 142.9 120 165 120 C187.1 120 205 123.6 205 128 C205 132.4 187.1 136 165 136 C142.9 136 125 132.4 125 128 Z"/>
+  <path class="thin" stroke-width="1.2" d="M140 128 Q150 123 160 128 Q170 133 180 128 Q186 125 192 128 M152 132 Q162 129 172 132"/>
+  <path d="M196 118 L196 90 L206 80 L226 80 L226 118 Z"/>
+  <path d="M212 80 L212 72 L222 72 L222 80"/>
+  <path d="M200 86 L188 74 L184 78"/>
+  <path class="thin" stroke-width="1.2" d="M202 98 L220 110 M220 98 L202 110"/>
+  <path class="accent" stroke="#D88A13" stroke-width="4" d="M150 34 L176 60 M176 34 L150 60"/>
+  <path d="M12 136 L228 136"/>
+</svg>

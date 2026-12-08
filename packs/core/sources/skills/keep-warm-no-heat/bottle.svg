@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none" stroke="#1C1F1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>keep-warm-no-heat: bottle</title>
+  <path class="water tint" fill="#2B7BB9" fill-opacity="0.25" stroke="none" d="M98 66 L142 66 L142 82 L98 84 Z"/>
+  <path class="tint" fill="#1C1F1A" fill-opacity="0.14" stroke="none" d="M88 84 L152 80 Q156 110 152 140 L88 140 Q84 112 88 84 Z"/>
+  <path class="accent tint" fill="#D88A13" fill-opacity="0.28" stroke="none" d="M109 22 L131 22 Q134 22 134 25 L134 35 Q134 38 131 38 L109 38 Q106 38 106 35 L106 25 Q106 22 109 22 Z"/>
+  <path d="M98 84 L98 64 Q98 52 110 46 L110 38 L130 38 L130 46 Q142 52 142 64 L142 82"/>
+  <path class="water" stroke="#2B7BB9" d="M98 66 L142 66"/>
+  <path d="M88 84 L152 80 Q156 110 152 140 L88 140 Q84 112 88 84 Z"/>
+  <path class="thin" stroke-width="1.2" d="M90 100 Q120 96 154 98 M88 120 Q120 116 154 118"/>
+  <path d="M152 80 L164 96 L154 110"/>
+  <path class="accent" stroke="#D88A13" d="M109 22 L131 22 Q134 22 134 25 L134 35 Q134 38 131 38 L109 38 Q106 38 106 35 L106 25 Q106 22 109 22 Z"/>
+  <path class="accent thin" stroke="#D88A13" stroke-width="1.2" d="M112 25 L112 35 M118 25 L118 35 M124 25 L124 35 M130 25 L130 35"/>
+  <path class="accent" stroke="#D88A13" d="M142 18 Q154 28 142 40"/>
+  <path class="accent" stroke="#D88A13" d="M142 40 L148 39 M142 40 L143 34"/>
+  <path class="accent thin" stroke="#D88A13" stroke-width="1.2" d="M70 72 Q64 64 70 56 Q76 48 70 40 M180 72 Q174 64 180 56 Q186 48 180 40"/>
+  <path d="M12 144 L228 144"/>
+</svg>

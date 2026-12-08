@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none" stroke="#1C1F1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>keep-warm-no-heat: pipes</title>
+  <path class="tint" fill="#1C1F1A" fill-opacity="0.14" stroke="none" d="M62 76 L178 76 L178 144 L62 144 Z"/>
+  <path d="M50 66 L190 66 Q192 66 192 68 L192 74 Q192 76 190 76 L50 76 Q48 76 48 74 L48 68 Q48 66 50 66 Z"/>
+  <path class="thin" stroke-width="1.2" d="M96 66 Q120 74 144 66"/>
+  <path d="M114 66 L114 40 Q114 32 122 32 L134 32 Q140 32 140 38 L140 44"/>
+  <path d="M108 66 L120 66"/>
+  <path class="thin" stroke-width="1.2" d="M110 28 L118 28 M114 28 L114 32"/>
+  <path class="water solid" fill="#2B7BB9" stroke="none" d="M140 49 C137 53 137 57 140 57 C143 57 143 53 140 49 Z"/>
+  <path class="water solid" fill="#2B7BB9" stroke="none" d="M140 59 C138 62 138 64 140 64 C142 64 142 62 140 59 Z"/>
+  <path d="M62 76 L62 144 M178 76 L178 144"/>
+  <path d="M62 78 L36 86 L36 136 L62 142 Z"/>
+  <path d="M178 78 L204 86 L204 136 L178 142 Z"/>
+  <path d="M40 112 C40 110.9 40.9 110 42 110 C43.1 110 44 110.9 44 112 C44 113.1 43.1 114 42 114 C40.9 114 40 113.1 40 112 Z"/>
+  <path d="M196 112 C196 110.9 196.9 110 198 110 C199.1 110 200 110.9 200 112 C200 113.1 199.1 114 198 114 C196.9 114 196 113.1 196 112 Z"/>
+  <path d="M120 76 L120 98 Q120 110 130 110 Q140 110 140 100 L140 96 L172 96"/>
+  <path class="water" stroke="#2B7BB9" d="M100 76 L100 130 L172 130"/>
+  <path class="water" stroke="#2B7BB9" d="M108 76 L108 120 L172 120"/>
+  <path class="accent" stroke="#D88A13" d="M10 100 Q18 94 26 100 Q34 106 42 100 Q50 94 58 100 L84 100"/>
+  <path class="accent" stroke="#D88A13" d="M78 95 L85 100 L78 105"/>
+  <path d="M12 144 L228 144"/>
+</svg>

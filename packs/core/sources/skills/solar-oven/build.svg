@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none" stroke="#1C1F1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>solar-oven: build</title>
+  <path class="tint" fill="#1C1F1A" fill-opacity="0.14" stroke="none" d="M38 62 L62 62 L62 138 L38 138 Z"/>
+  <path class="tint" fill="#1C1F1A" fill-opacity="0.14" stroke="none" d="M178 62 L202 62 L202 138 L178 138 Z"/>
+  <path class="tint" fill="#1C1F1A" fill-opacity="0.14" stroke="none" d="M62 130 L178 130 L178 138 L62 138 Z"/>
+  <path d="M36 60 L204 60 L204 140 L36 140 Z"/>
+  <path d="M36 60 L22 36 M204 60 L218 36"/>
+  <path d="M62 60 L62 130 L178 130 L178 60"/>
+  <path d="M62 60 L54 44 M178 60 L186 44"/>
+  <path class="thin" stroke-width="1.2" d="M42 70 Q48 64 54 70 Q60 76 56 82 M44 90 Q52 86 56 94 Q58 100 50 102 M42 112 Q50 108 56 114 Q60 122 52 124 M46 128 Q52 132 58 128 M186 70 Q192 64 198 70 Q202 76 196 82 M184 92 Q192 88 196 96 Q198 102 190 104 M186 114 Q194 110 198 118 Q200 124 192 126 M78 134 Q86 130 94 134 Q100 138 108 134 M120 134 Q128 130 136 134 Q142 138 150 134 M160 134 Q166 131 172 134"/>
+  <path d="M12 144 L228 144"/>
+</svg>
