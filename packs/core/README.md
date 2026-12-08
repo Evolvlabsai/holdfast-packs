@@ -62,7 +62,8 @@ is the `location` a search hit cites. Overlay features must carry
   with their line drawings and ship in Core's optional `skills` table. Older
   apps ignore the table. `test_every_skill_on_main_has_passed_review` is their
   merge gate, the same as for cards.
-  The first twelve passed review on 2026-11-16 (Core 2026.11.17).
+  The first twelve passed review on 2026-11-16 (Core 2026.11.17); fourteen more
+  on 2026-12-08 (Core 2026.12.08).
 - **New and changed cards arrive as pull requests** with `status: draft`
   (see `CONTRIBUTING.md`). The test
   `test_every_card_on_main_has_passed_medical_review` keeps them red until a
