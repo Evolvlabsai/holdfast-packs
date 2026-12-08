@@ -46,6 +46,7 @@ for f in ("favicon.svg", "favicon.ico", "apple-touch-icon-180.png"):
 shutil.copy(BRAND / "01_Logos_SVG" / "horizontal" / "holdfast-horizontal-reverse.svg", A / "brand" / "logo-reverse.svg")
 shutil.copy(BRAND / "04_Social_and_Media" / "backgrounds" / "holdfast-pattern-dark-1920x1080.svg", A / "brand" / "pattern-dark.svg")
 shutil.copy(PACKS / "web-src" / "badges" / "google-play-badge.png", A / "brand" / "google-play-badge.png")  # official, unaltered
+shutil.copy(PACKS / "web-src" / "badges" / "app-store-badge.svg", A / "brand" / "app-store-badge.svg")  # official, unaltered
 shutil.copy(BRAND / "04_Social_and_Media" / "share-card" / "holdfast-share-card-dark-1200x630.png", A / "brand" / "share-card.png")
 
 # Screenshots: 720 wide WebP (and 360 for small screens)

@@ -12,11 +12,12 @@
 <link rel="canonical" href="https://holdfastprep.com/">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="google-play-app" content="app-id=com.evolvlabs.holdfast">
+<meta name="apple-itunes-app" content="app-id=6833131451">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Holdfast">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="Holdfast: your emergency plan, even with no signal">
-<meta property="og:description" content="Offline maps, directions, first-aid cards and your family's plan on your phone. Free on Android. No account, no ads, no tracking.">
+<meta property="og:description" content="Offline maps, directions, first-aid cards and your family's plan on your phone. Free on iPhone and Android. No account, no ads, no tracking.">
 <meta property="og:image" content="https://holdfastprep.com/assets/brand/share-card.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
@@ -25,16 +26,16 @@
 <meta property="og:url" content="https://holdfastprep.com/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Holdfast: your emergency plan, even with no signal">
-<meta name="twitter:description" content="Offline maps, directions, first-aid cards and your family's plan on your phone. Free on Android. No account, no ads, no tracking.">
+<meta name="twitter:description" content="Offline maps, directions, first-aid cards and your family's plan on your phone. Free on iPhone and Android. No account, no ads, no tracking.">
 <meta name="twitter:image" content="https://holdfastprep.com/assets/brand/share-card.png">
 <meta name="twitter:image:alt" content="The Holdfast logo on dark green: Offline survival and emergency prep.">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"Organization","@id":"https://holdfastprep.com/#org","name":"EvolvLabs","url":"https://holdfastprep.com/","email":"support@holdfastprep.com"},
 {"@type":"WebSite","@id":"https://holdfastprep.com/#site","name":"Holdfast","url":"https://holdfastprep.com/","publisher":{"@id":"https://holdfastprep.com/#org"}},
-{"@type":"MobileApplication","name":"Holdfast","operatingSystem":"Android","applicationCategory":"LifestyleApplication",
+{"@type":"MobileApplication","name":"Holdfast","operatingSystem":"Android, iOS","applicationCategory":"LifestyleApplication",
  "description":"Offline maps, directions, first-aid cards and your family's emergency plan on your phone. Works with no signal. No account, no ads, no tracking.",
- "url":"https://holdfastprep.com/","installUrl":"https://play.google.com/store/apps/details?id=com.evolvlabs.holdfast",
+ "url":"https://holdfastprep.com/","installUrl":["https://play.google.com/store/apps/details?id=com.evolvlabs.holdfast","https://apps.apple.com/us/app/holdfast-survival-vault/id6833131451"],
  "image":"https://holdfastprep.com/assets/brand/share-card.png","publisher":{"@id":"https://holdfastprep.com/#org"},
  "offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
 ]}
@@ -97,11 +98,16 @@
     border-left: 4px solid var(--amber); padding: .6rem 0 .6rem 1rem; max-width: 34rem;
   }
   .status strong { color: var(--amber); font-weight: 700; }
-  .get { margin-top: 1.5rem; }
+  .get { margin-top: 1.5rem; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px; }
   /* Official Google Play badge, unchanged. The PNG has 41/250 clear space built in, so pull it left to line up with the text. */
-  .play { display: inline-block; margin-left: -14px; border-radius: 12px; }
+  .get a { display: block; border-radius: 9px; }
+  .get a:focus-visible { outline: 3px solid var(--ivory); outline-offset: 3px; }
+  /* Both badges official and unaltered, at the same visible height (56px). The Play PNG has
+     41/250 clear space built in, so it is drawn 84px tall and pulled in by 14px on each side. */
+  .play { margin: -14px; }
   .play img { height: 84px; width: auto; }
-  .play:focus-visible { outline: 3px solid var(--ivory); outline-offset: -8px; }
+  .play:focus-visible { outline-offset: -11px; }
+  .apple img { height: 56px; width: auto; }
   .get + .status { margin-top: 1.25rem; }
   .phone {
     width: min(19rem, 78vw); margin-inline: auto; border-radius: 2.4rem 2.4rem 0 0;
@@ -182,8 +188,8 @@
       <h1>Your emergency plan, even with no signal.</h1>
       <p class="lede">Holdfast keeps offline maps, directions, first-aid cards and your family's plan
         on your phone. Set it up once at home. After that, it works with no internet and no cell service.</p>
-      <p class="get"><a class="play" href="https://play.google.com/store/apps/details?id=com.evolvlabs.holdfast"><img src="assets/brand/google-play-badge.png" width="646" height="250" alt="Get it on Google Play"></a></p>
-      <p class="status"><strong>Free on Android</strong> iPhone app coming soon to the App Store. Maps cover the United States.</p>
+      <p class="get"><a class="apple" href="https://apps.apple.com/us/app/holdfast-survival-vault/id6833131451"><img src="assets/brand/app-store-badge.svg" width="120" height="40" alt="Download on the App Store"></a><a class="play" href="https://play.google.com/store/apps/details?id=com.evolvlabs.holdfast"><img src="assets/brand/google-play-badge.png" width="646" height="250" alt="Get it on Google Play"></a></p>
+      <p class="status"><strong>Free on iPhone and Android</strong> Maps cover the United States.</p>
     </div>
     <div class="phone">
       <img src="assets/img/home-720.webp" srcset="assets/img/home-360.webp 360w, assets/img/home-720.webp 720w"
