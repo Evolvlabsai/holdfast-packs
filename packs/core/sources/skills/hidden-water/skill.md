@@ -14,7 +14,8 @@ warnings:
   - Never drink water from a toilet bowl, a waterbed, a swimming pool or spa, or a radiator or heating boiler.
   - Water from the water heater can be very hot. Let it cool before you drain it.
 source: FEMA and American Red Cross, Food and Water in an Emergency (hidden water sources); CDC, How to Find Clean Water in an Emergency
-status: draft
+status: reviewed
+reviewed: 2026-12-08
 ---
 
 ## Close the main water valve

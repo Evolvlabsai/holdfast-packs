@@ -15,7 +15,8 @@ warnings:
   - Look up before you build. Do not build under dead trees or dead branches. They can fall without warning.
   - Leaf piles and logs can hide snakes, ticks, scorpions and stinging ants. Kick through debris and check it before you lie down in it.
 source: U.S. Army FM 3-05.70 Survival (2002), chapter 5 (shelters, debris hut)
-status: draft
+status: reviewed
+reviewed: 2026-12-08
 ---
 
 ## Pick the spot

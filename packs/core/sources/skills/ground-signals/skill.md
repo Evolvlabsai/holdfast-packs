@@ -13,7 +13,8 @@ warnings:
   - Keep signal fires away from dry grass, brush and overhanging branches. Clear the ground around each fire.
   - Do not stand in the open near a helicopter as it lands. Wait until the crew waves you in.
 source: U.S. Army FM 3-05.70 Survival (2002), chapter 19 (signaling); FAA Aeronautical Information Manual 6-2 (ground-air visual code for survivors)
-status: draft
+status: reviewed
+reviewed: 2026-12-08
 ---
 
 ## Find open ground

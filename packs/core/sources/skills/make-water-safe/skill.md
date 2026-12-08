@@ -17,7 +17,8 @@ warnings:
   - Never use bleach with added cleaners, scent or color-safe formulas to treat water.
   - Let boiled water cool before you handle it.
 source: CDC, Making Water Safe in an Emergency; EPA, Emergency Disinfection of Drinking Water
-status: draft
+status: reviewed
+reviewed: 2026-12-08
 ---
 
 ## Pick the cleanest source

@@ -16,7 +16,8 @@ warnings:
   - Never store water in a container that held bleach, pesticides or other chemicals.
   - Do not drink the bleach mix. Pour it out before you fill the container.
 source: CDC, How to Create an Emergency Water Supply; Ready.gov, Water; FEMA and American Red Cross, Food and Water in an Emergency
-status: draft
+status: reviewed
+reviewed: 2026-12-08
 ---
 
 ## Plan the amount

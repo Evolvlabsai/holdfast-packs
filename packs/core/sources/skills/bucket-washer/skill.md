@@ -17,7 +17,8 @@ warnings:
   - Never wash clothes in flood water or any water that may be unsafe.
   - Keep the laundry plunger for laundry only. Never use it on a toilet.
 source: Oregon Office of Emergency Management, Be 2 Weeks Ready (emergency washing machine); University of Georgia Extension, how to clean clothes after a flood; Boy Scouts of America, Scout Life (gray water 200 feet from water)
-status: draft
+status: reviewed
+reviewed: 2026-12-08
 ---
 
 ## Get the plunger ready

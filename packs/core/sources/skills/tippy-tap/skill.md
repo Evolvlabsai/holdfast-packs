@@ -18,7 +18,8 @@ needs:
 warnings:
   - Hold the hot nail with pliers. Keep the candle flame away from your hands and the jug.
 source: CDC: How to Make a Tippy Tap (poster); CDC: When and How to Wash Your Hands; Practical Action tippy-tap guide
-status: draft
+status: reviewed
+reviewed: 2026-12-08
 ---
 
 ## Make the pour hole

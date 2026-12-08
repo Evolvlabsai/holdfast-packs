@@ -19,7 +19,8 @@ warnings:
   - Germs grow fast in food between 40°F and 140°F. Food must not sit in that range for more than 2 hours. Boil it again before you eat.
   - If you boil on a camp stove or grill, do it outdoors. The fumes have carbon monoxide.
 source: Common retained-heat cooking practice; CDC food safety (the danger zone and the 2-hour rule)
-status: draft
+status: reviewed
+reviewed: 2026-12-08
 ---
 
 ## Make a warm nest

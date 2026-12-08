@@ -14,7 +14,8 @@ warnings:
   - Stay out of the smoke. It is poison and can knock you out fast.
   - Young children and older adults should not use an extinguisher. They should get out.
 source: U.S. Fire Administration (FEMA) fire extinguishers; OSHA portable extinguisher use; Ready.gov home fires
-status: draft
+status: reviewed
+reviewed: 2026-12-08
 ---
 
 ## Check before you fight it

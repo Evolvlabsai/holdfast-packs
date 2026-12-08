@@ -19,7 +19,8 @@ warnings:
   - Never look at the sun or into the glare off the foil. Wear sunglasses when you aim it.
   - Undercooked or cooled food can make you sick. Cook meat only if you can check it with a food thermometer.
 source: Solar Cookers International (box cookers); CDC food safety (safe cooking temperatures and the danger zone)
-status: draft
+status: reviewed
+reviewed: 2026-12-08
 ---
 
 ## Nest two boxes

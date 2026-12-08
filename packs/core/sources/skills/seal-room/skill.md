@@ -19,7 +19,8 @@ warnings:
   - Never run a generator, grill or camp stove inside. Carbon monoxide can kill in minutes.
   - Do not shelter in a car. Cars are not airtight enough.
 source: CDC "What to Do to Shelter in Place for a Chemical Emergency"; Ready.gov chemical emergencies; American Red Cross shelter-in-place guide
-status: draft
+status: reviewed
+reviewed: 2026-12-08
 ---
 
 ## Get inside now

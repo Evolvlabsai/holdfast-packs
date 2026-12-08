@@ -18,7 +18,8 @@ warnings:
   - Keep a battery carbon monoxide alarm near where you sleep. If you feel sick, dizzy or weak, get to fresh air right away.
   - Space heaters and candles start fires. Never leave them alone. Keep anything that can burn at least 3 feet away.
 source: CDC winter weather (Hypothermia; Safety during and after a winter storm); Ready.gov winter weather and power outages; American Red Cross winter storm safety and frozen pipes; National Weather Service cold safety; healthdirect (Australian Government) on hot water bottles
-status: draft
+status: reviewed
+reviewed: 2026-12-08
 ---
 
 ## Dress in layers

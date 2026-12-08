@@ -16,7 +16,8 @@ warnings:
   - A fan alone will not keep you safe in very hot weather. Get to a cool place.
   - Hot skin, confusion or fainting can mean heat stroke. Call 911.
 source: CDC: Heat and Your Health; Ready.gov: Extreme Heat; ReadyNC: Extreme Heat
-status: draft
+status: reviewed
+reviewed: 2026-12-08
 ---
 
 ## Block the sun by day

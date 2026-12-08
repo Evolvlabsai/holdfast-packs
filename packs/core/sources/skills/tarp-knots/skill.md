@@ -13,7 +13,8 @@ needs:
 warnings:
   - Practice these knots before you need them. Tie a knot again if it looks loose.
 source: U.S. Army FM 3-05.70 Survival, Appendix A (bowline, clove hitch); Boy Scouts of America, Scout Life, How to Tie a Taut-Line Hitch
-status: draft
+status: reviewed
+reviewed: 2026-12-08
 ---
 
 ## Bowline: make a small loop
