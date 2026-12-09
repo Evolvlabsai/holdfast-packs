@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none" stroke="#1C1F1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>make-water-safe: drops of plain bleach into a gallon of clear water</title>
+  <path class="water tint" fill="#2B7BB9" fill-opacity="0.28" stroke="none" d="M114 110 L186 110 L186 132 Q186 134 184 134 L116 134 Q114 134 114 132 Z"/>
+  <path d="M24 136 L24 76 Q24 66 34 64 L40 62 L40 50 L54 50 L54 62 L62 64 Q72 66 72 76 L72 136 Z"/>
+  <path class="thin" stroke-width="1.2" d="M40 56 L54 56 M32 94 L64 94 L64 122 L32 122 Z"/>
+  <path class="thin" stroke-width="1.2" d="M62 64 Q82 66 72 90"/>
+  <path d="M144 30 L144 22 Q144 12 150 12 Q156 12 156 22 L156 30 Z"/>
+  <path d="M146 30 L146 52 L150 58 L154 52 L154 30"/>
+  <path class="accent solid" fill="#D88A13" stroke="none" d="M150 64 C148 68 147 70 147 72 C147 73.7 148.3 75 150 75 C151.7 75 153 73.7 153 72 C153 70 152 68 150 64 Z M150 80 C148 84 147 86 147 88 C147 89.7 148.3 91 150 91 C151.7 91 153 89.7 153 88 C153 86 152 84 150 80 Z"/>
+  <path d="M142 84 L142 92 Q114 94 112 108 L112 132 Q112 136 116 136 L184 136 Q188 136 188 132 L188 108 Q186 94 158 92 L158 84"/>
+  <path class="thin" stroke-width="1.2" d="M164 93 Q184 92 180 112"/>
+  <path class="water" stroke="#2B7BB9" d="M114 110 L186 110"/>
+  <path class="water thin" stroke="#2B7BB9" stroke-width="1.2" d="M140 116 Q150 112 160 116 M134 122 Q150 117 166 122"/>
+  <path d="M12 136 L228 136"/>
+</svg>

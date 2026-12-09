@@ -84,11 +84,16 @@ Allow: /
 
 Sitemap: https://holdfastprep.com/sitemap.xml
 """
-SITEMAP = """<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://holdfastprep.com/</loc></url>
-</urlset>
-"""
+# Skill guide pages (web/skills/), then a sitemap that lists every page
+import sys
+sys.path.insert(0, str(PACKS / "scripts"))
+import web_pages  # noqa: E402
+
+pages = [("https://holdfastprep.com/", None)] + web_pages.build(PACKS, SITE)
+SITEMAP = ('<?xml version="1.0" encoding="UTF-8"?>\n'
+           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+           + "".join(f"  <url><loc>{u}</loc>{f'<lastmod>{d}</lastmod>' if d else ''}</url>\n" for u, d in pages)
+           + "</urlset>\n")
 NOT_FOUND = """<!doctype html>
 <html lang="en">
 <head>

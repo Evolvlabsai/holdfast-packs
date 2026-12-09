@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none" stroke="#1C1F1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>debris-hut: debris</title>
+  <path class="tint" fill="#1C1F1A" fill-opacity="0.14" stroke="none" d="M24 140 C30 128 34 118 42 110 C48 96 56 88 66 76 C74 62 84 52 94 40 C102 30 112 22 120 22 C128 22 138 30 146 40 C156 52 166 62 174 76 C184 88 192 96 198 110 C206 118 210 128 216 140 Z"/>
+  <path d="M24 140 C30 128 34 118 42 110 C48 96 56 88 66 76 C74 62 84 52 94 40 C102 30 112 22 120 22 C128 22 138 30 146 40 C156 52 166 62 174 76 C184 88 192 96 198 110 C206 118 210 128 216 140 Z"/>
+  <path d="M94 140 L120 62 L146 140"/>
+  <path class="thin" stroke-width="1.2" d="M50 120 Q56 114 62 118 M80 92 Q86 86 92 90 M70 128 Q76 122 82 126 M108 44 Q114 38 120 42 M150 60 Q156 54 162 58 M168 100 Q174 94 180 98 M160 126 Q166 120 172 124 M190 124 Q196 118 202 122 M132 34 Q138 28 144 32 M60 104 Q66 98 72 102 M176 116 Q182 110 188 114 M92 66 Q98 60 104 64"/>
+  <path class="accent tint" fill="#D88A13" fill-opacity="0.25" stroke="none" d="M98 140 L142 140 L139 131 L101 131 Z"/>
+  <path class="accent thin" stroke="#D88A13" stroke-width="1.2" d="M98 140 L142 140 L139 131 L101 131 Z"/>
+  <path class="accent" stroke="#D88A13" d="M120 26 L120 58 M114 32 L120 26 L126 32 M114 52 L120 58 L126 52"/>
+  <path d="M8 140 L232 140"/>
+</svg>

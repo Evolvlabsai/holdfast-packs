@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none" stroke="#1C1F1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>debris-hut: door</title>
+  <path class="tint" fill="#1C1F1A" fill-opacity="0.14" stroke="none" d="M30 140 C40 112 60 96 80 84 C96 72 108 58 120 50 C132 58 144 72 160 84 C180 96 200 112 210 140 Z"/>
+  <path d="M30 140 C40 112 60 96 80 84 C96 72 108 58 120 50 C132 58 144 72 160 84 C180 96 200 112 210 140 Z"/>
+  <path class="solid" fill="#1C1F1A" stroke="none" d="M104 140 L120 98 L136 140 Z"/>
+  <path d="M104 140 L120 98 L136 140"/>
+  <path class="accent tint" fill="#D88A13" fill-opacity="0.25" stroke="none" d="M100 140 C102 126 112 118 122 118 C134 118 142 128 144 140 Z"/>
+  <path class="accent" stroke="#D88A13" d="M100 140 C102 126 112 118 122 118 C134 118 142 128 144 140 Z"/>
+  <path class="accent thin" stroke="#D88A13" stroke-width="1.2" d="M108 134 Q114 128 120 132 M122 126 Q128 120 134 124 M126 136 Q132 130 138 134"/>
+  <path class="thin" stroke-width="1.2" d="M48 120 Q54 114 60 118 M70 100 Q76 94 82 98 M160 100 Q166 94 172 98 M180 122 Q186 116 192 120 M120 70 Q126 64 132 68"/>
+  <path d="M8 140 L232 140"/>
+</svg>

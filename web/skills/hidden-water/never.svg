@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none" stroke="#1C1F1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>hidden-water: never drink from a toilet bowl, a radiator or a pool</title>
+  <path class="water tint" fill="#2B7BB9" fill-opacity="0.28" stroke="none" d="M162 112 Q170 108 178 112 Q186 116 194 112 Q202 108 210 112 Q218 116 226 112 L226 140 L162 140 Z"/>
+  <path d="M20 70 L20 92 L84 92 L84 70"/>
+  <path d="M26 60 L78 60 L78 70 L26 70 Z"/>
+  <path d="M24 92 Q24 118 46 122 L44 138 L60 138 L58 122 Q80 118 80 92"/>
+  <path d="M102 66 L102 66 Q106 66 106 70 L106 128 Q106 132 102 132 L102 132 Q98 132 98 128 L98 70 Q98 66 102 66 Z"/>
+  <path d="M112 66 L112 66 Q116 66 116 70 L116 128 Q116 132 112 132 L112 132 Q108 132 108 128 L108 70 Q108 66 112 66 Z"/>
+  <path d="M122 66 L122 66 Q126 66 126 70 L126 128 Q126 132 122 132 L122 132 Q118 132 118 128 L118 70 Q118 66 122 66 Z"/>
+  <path d="M132 66 L132 66 Q136 66 136 70 L136 128 Q136 132 132 132 L132 132 Q128 132 128 128 L128 70 Q128 66 132 66 Z"/>
+  <path d="M142 66 L142 66 Q146 66 146 70 L146 128 Q146 132 142 132 L142 132 Q138 132 138 128 L138 70 Q138 66 142 66 Z"/>
+  <path class="thin" stroke-width="1.2" d="M96 76 L148 76 M96 122 L148 122"/>
+  <path d="M100 132 L100 140 M144 132 L144 140"/>
+  <path class="water" stroke="#2B7BB9" d="M162 112 Q170 108 178 112 Q186 116 194 112 Q202 108 210 112 Q218 116 226 112"/>
+  <path d="M182 140 L182 78 Q182 70 190 70 Q196 70 196 78 M204 140 L204 78 Q204 70 212 70 Q218 70 218 78"/>
+  <path class="thin" stroke-width="1.2" d="M182 96 L204 96 M182 112 L204 112 M182 128 L204 128"/>
+  <path class="accent" stroke="#D88A13" stroke-width="4" d="M38 20 L66 48 M66 20 L38 48 M108 20 L136 48 M136 20 L108 48 M180 20 L208 48 M208 20 L180 48"/>
+  <path d="M12 144 L228 144"/>
+</svg>

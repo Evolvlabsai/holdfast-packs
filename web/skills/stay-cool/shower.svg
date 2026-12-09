@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none" stroke="#1C1F1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>stay-cool: shower</title>
+  <path d="M200 14 L200 30 Q200 36 194 36 L150 36 Q140 36 136 44 L132 52"/>
+  <path class="tint" fill="#1C1F1A" fill-opacity="0.14" stroke="none" d="M112 52 L152 52 L146 64 L118 64 Z"/>
+  <path d="M120 52 L144 52 M112 64 L152 64 L144 52 M112 64 L120 52"/>
+  <path d="M112 64 C112 68 152 68 152 64"/>
+  <path class="water" stroke="#2B7BB9" d="M114 70 L101.4 104 M120 70 L111.6 104 M126 70 L121.8 104 M132 70 L132 104 M138 70 L142.2 104 M144 70 L152.4 104 M150 70 L162.6 104"/>
+  <path class="water thin" stroke="#2B7BB9" stroke-width="1.2" d="M99.5 112 L95.7 132 M110.3 112 L107.8 132 M121.2 112 L119.9 132 M132 112 L132 132 M142.8 112 L144.1 132 M153.7 112 L156.2 132 M164.5 112 L168.3 132"/>
+  <path d="M12 144 L228 144"/>
+</svg>

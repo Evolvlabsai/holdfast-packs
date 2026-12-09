@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none" stroke="#1C1F1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>seal-room: pick the room</title>
+  <path class="accent tint" fill="#D88A13" fill-opacity="0.25" stroke="none" d="M96 60 L144 60 L144 96 L96 96 Z"/>
+  <path class="tint" fill="#1C1F1A" fill-opacity="0.14" stroke="none" d="M8 140 C8 126 20 122 30 126 C36 118 46 122 50 128 L50 140 Z M190 128 C196 120 208 120 212 126 C222 122 232 128 232 140 L190 140 Z"/>
+  <path d="M40 60 L120 14 L200 60"/>
+  <path d="M50 54 L50 140 L190 140 L190 54"/>
+  <path d="M50 96 L190 96 M96 60 L96 96 M144 60 L144 96 M50 60 L190 60"/>
+  <path class="thin" stroke-width="1.2" d="M56 70 L76 70 L76 86 L56 86 Z M164 70 L184 70 L184 86 L164 86 Z M60 108 L80 108 L80 124 L60 124 Z M160 108 L180 108 L180 124 L160 124 Z"/>
+  <path d="M50 140 L50 156 M190 140 L190 156"/>
+  <path class="thin" stroke-width="1.2" d="M50 156 L190 156"/>
+  <path class="accent" stroke="#D88A13" d="M96 60 L144 60 L144 96 L96 96 Z"/>
+  <path class="accent" stroke="#D88A13" d="M117.2 68.8 C117.2 67.3 118.5 66 120 66 C121.5 66 122.8 67.3 122.8 68.8 C122.8 70.3 121.5 71.6 120 71.6 C118.5 71.6 117.2 70.3 117.2 68.8 Z M120 71.6 L120 82.2 M115.5 94 L120 82.2 L124.5 94 M115 77.2 L120 73.8 L125 77.2"/>
+  <path class="thin" stroke-width="1.2" d="M200 120 C210 116 220 124 230 120 M196 132 C208 128 220 136 232 132 M8 124 C18 120 28 128 36 124"/>
+  <path d="M8 140 L50 140 M190 140 L232 140"/>
+</svg>

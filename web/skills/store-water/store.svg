@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none" stroke="#1C1F1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>store-water: jugs on a low shelf in a cool, dark closet, away from a gas can</title>
+  <path class="tint" fill="#1C1F1A" fill-opacity="0.14" stroke="none" d="M20 16 L132 16 L132 140 L20 140 Z"/>
+  <path class="water tint" fill="#2B7BB9" fill-opacity="0.28" stroke="none" d="M27.3 78.1 L45.1 78.1 L45.1 94.7 L27.3 94.7 Z"/>
+  <path class="water tint" fill="#2B7BB9" fill-opacity="0.28" stroke="none" d="M53.3 78.1 L71.1 78.1 L71.1 94.7 L53.3 94.7 Z"/>
+  <path class="water tint" fill="#2B7BB9" fill-opacity="0.28" stroke="none" d="M79.3 78.1 L97.1 78.1 L97.1 94.7 L79.3 94.7 Z"/>
+  <path class="water tint" fill="#2B7BB9" fill-opacity="0.28" stroke="none" d="M105.3 78.1 L123.1 78.1 L123.1 94.7 L105.3 94.7 Z"/>
+  <path class="water tint" fill="#2B7BB9" fill-opacity="0.28" stroke="none" d="M27.3 122.1 L45.1 122.1 L45.1 138.7 L27.3 138.7 Z"/>
+  <path class="water tint" fill="#2B7BB9" fill-opacity="0.28" stroke="none" d="M53.3 122.1 L71.1 122.1 L71.1 138.7 L53.3 138.7 Z"/>
+  <path class="water tint" fill="#2B7BB9" fill-opacity="0.28" stroke="none" d="M79.3 122.1 L97.1 122.1 L97.1 138.7 L79.3 138.7 Z"/>
+  <path class="water tint" fill="#2B7BB9" fill-opacity="0.28" stroke="none" d="M105.3 122.1 L123.1 122.1 L123.1 138.7 L105.3 138.7 Z"/>
+  <path d="M16 12 L136 12 L136 140 M16 12 L16 140"/>
+  <path d="M20 98 L132 98 M28 98 L28 104 M124 98 L124 104"/>
+  <path d="M26 96 L26 75.8 Q26 72.9 32.1 71.1 L33.3 67.1 L39.1 67.1 L40.3 71.1 Q46.4 72.9 46.4 75.8 L46.4 96 Z"/>
+  <path class="thin" stroke-width="1.2" d="M41.3 71.7 Q50.6 71.7 46.4 79.2"/>
+  <path d="M52 96 L52 75.8 Q52 72.9 58.1 71.1 L59.3 67.1 L65.1 67.1 L66.3 71.1 Q72.4 72.9 72.4 75.8 L72.4 96 Z"/>
+  <path class="thin" stroke-width="1.2" d="M67.3 71.7 Q76.7 71.7 72.4 79.2"/>
+  <path d="M78 96 L78 75.8 Q78 72.9 84.1 71.1 L85.3 67.1 L91.1 67.1 L92.3 71.1 Q98.4 72.9 98.4 75.8 L98.4 96 Z"/>
+  <path class="thin" stroke-width="1.2" d="M93.3 71.7 Q102.7 71.7 98.4 79.2"/>
+  <path d="M104 96 L104 75.8 Q104 72.9 110.1 71.1 L111.3 67.1 L117.1 67.1 L118.3 71.1 Q124.4 72.9 124.4 75.8 L124.4 96 Z"/>
+  <path class="thin" stroke-width="1.2" d="M119.3 71.7 Q128.7 71.7 124.4 79.2"/>
+  <path d="M26 140 L26 119.8 Q26 116.9 32.1 115.1 L33.3 111.1 L39.1 111.1 L40.3 115.1 Q46.4 116.9 46.4 119.8 L46.4 140 Z"/>
+  <path class="thin" stroke-width="1.2" d="M41.3 115.7 Q50.6 115.7 46.4 123.2"/>
+  <path d="M52 140 L52 119.8 Q52 116.9 58.1 115.1 L59.3 111.1 L65.1 111.1 L66.3 115.1 Q72.4 116.9 72.4 119.8 L72.4 140 Z"/>
+  <path class="thin" stroke-width="1.2" d="M67.3 115.7 Q76.7 115.7 72.4 123.2"/>
+  <path d="M78 140 L78 119.8 Q78 116.9 84.1 115.1 L85.3 111.1 L91.1 111.1 L92.3 115.1 Q98.4 116.9 98.4 119.8 L98.4 140 Z"/>
+  <path class="thin" stroke-width="1.2" d="M93.3 115.7 Q102.7 115.7 98.4 123.2"/>
+  <path d="M104 140 L104 119.8 Q104 116.9 110.1 115.1 L111.3 111.1 L117.1 111.1 L118.3 115.1 Q124.4 116.9 124.4 119.8 L124.4 140 Z"/>
+  <path class="thin" stroke-width="1.2" d="M119.3 115.7 Q128.7 115.7 124.4 123.2"/>
+  <path d="M176 140 L176 96 L188 84 L222 84 L222 140 Z"/>
+  <path d="M192 84 L192 74 L206 74 M200 74 L200 84"/>
+  <path class="thin" stroke-width="1.2" d="M182 104 L216 124 M216 104 L182 124"/>
+  <path class="accent thin" stroke="#D88A13" stroke-width="1.2" d="M148 60 L149 60 L150 60 L151 60 L152 60 L153 60 L154 60 L155 60 L156 60 L157 60 L158 60 L159 60 L160 60 L161 60 L162 60 L163 60 L164 60 L165 60 L166 60 L167 60 L168 60 L169 60 L170 60 L171 60 L172 60 L173 60 L174 60 L175 60 L176 60 M176 60 L169.9 63.4 M176 60 L169.9 56.6 M176 60 L175 60 L174 60 L173 60 L172 60 L171 60 L170 60 L169 60 L168 60 L167 60 L166 60 L165 60 L164 60 L163 60 L162 60 L161 60 L160 60 L159 60 L158 60 L157 60 L156 60 L155 60 L154 60 L153 60 L152 60 L151 60 L150 60 L149 60 L148 60 M148 60 L154.1 56.6 M148 60 L154.1 63.4"/>
+  <path d="M12 140 L228 140"/>
+</svg>

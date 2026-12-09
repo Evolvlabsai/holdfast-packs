@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Holdfast: offline maps and emergency plans</title>
-<meta name="description" content="Holdfast keeps offline maps, directions, first-aid cards and your family's emergency plan on your phone. It works with no signal. No account, no ads, no tracking.">
+<title>Holdfast: Free Offline Survival and Emergency Prep App</title>
+<meta name="description" content="Free emergency prep app for iPhone and Android. Offline maps, first aid, survival skills and your family's plan. Works with no signal. No account, no ads.">
 <meta name="theme-color" content="#164622">
 <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/brand/favicon.ico" sizes="any">
@@ -40,6 +40,7 @@
  "offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
 ]}
 </script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does Holdfast work with no internet or cell service?","acceptedAnswer":{"@type":"Answer","text":"Yes. Set it up once at home over Wi-Fi and pick your states. After that, the maps, directions, guides, survival skills and your family's plan all work with no signal."}},{"@type":"Question","name":"Is Holdfast free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Holdfast is free on iPhone and Android. It has no ads and no subscription. You can leave an optional tip in the app."}},{"@type":"Question","name":"Which places do the maps cover?","acceptedAnswer":{"@type":"Answer","text":"All 50 states and Washington, DC. You get road and topo maps, and driving and walking directions that work offline, even across state lines."}},{"@type":"Question","name":"Do I need an account?","acceptedAnswer":{"@type":"Answer","text":"No. There is no sign-up. Your plan, contacts and supplies stay on your phone, and the private parts are encrypted."}},{"@type":"Question","name":"Where does the information come from?","acceptedAnswer":{"@type":"Answer","text":"The guides and quick cards are based on public information from Ready.gov (FEMA), the CDC, the EPA, the USDA, the National Weather Service and US Army field manuals. Maps come from OpenStreetMap and elevation data from the USGS. Holdfast is not a government app."}}]}</script>
 <link rel="preload" href="assets/fonts/open-sans-bold.woff2" as="font" type="font/woff2" crossorigin>
 <style>
   @font-face { font-family: "Open Sans"; src: url("assets/fonts/open-sans-regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
@@ -167,6 +168,16 @@
   .help { margin-top: 2.5rem; color: var(--muted); }
   .help a { color: var(--forest); font-weight: 600; }
 
+  /* FAQ */
+  .faq { background: #fff; padding-block: 4.5rem; border-bottom: 1px solid var(--line); }
+  .faq dl { margin: 2rem 0 0; display: grid; gap: 1.75rem 4rem; }
+  @media (min-width: 48rem) { .faq dl { grid-template-columns: 1fr 1fr; } }
+  .faq dt { font-weight: 700; font-size: 1.15rem; }
+  .faq dd { margin: .4rem 0 0; color: #3E443C; max-width: 34rem; }
+  .plates h3 a { text-decoration: none; }
+  .plates h3 a:hover { text-decoration: underline; }
+  .skills .intro a { color: var(--forest); }
+
   footer { background: var(--charcoal); color: #C9CCC5; padding-block: 2rem; font-size: .92rem; }
   footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; }
   footer nav { display: flex; flex-wrap: wrap; gap: 1.25rem; }
@@ -179,7 +190,8 @@
   <div class="wrap top">
     <a href="./"><img src="assets/brand/logo-reverse.svg" alt="Holdfast" width="160" height="32"></a>
     <nav aria-label="Main">
-      <a href="#skills">Skills</a>
+      <a href="/skills/">Skills</a>
+      <a href="#faq">FAQ</a>
       <a href="https://evolvlabsai.github.io/holdfast-packs/privacy.html">Privacy</a>
     </nav>
   </div>
@@ -257,8 +269,9 @@
     <div class="wrap">
       <div class="intro">
         <h2 id="skills-title">Skills you can do with what's in the house</h2>
-        <p>12 survival projects, each with step-by-step drawings, a list of what you need, and what to watch out for.
-          Here are six of them.</p>
+        <p>Survival projects for power outages, storms and evacuations. Each one has step-by-step drawings,
+          a list of what you need, and what to watch out for. Here are six of them.
+          <a href="/skills/"><strong>See every survival skill</strong></a></p>
       </div>
       <ul class="plates">
         <li><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none" stroke="#1C1F1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
@@ -286,7 +299,7 @@
   <path d="M16 144 L16 150 L224 150 L224 144"/>
   <path d="M26 150 L26 160 M214 150 L214 160"/>
   <path class="thin" stroke-width="1.2" d="M22 147 Q38.3 146 54.7 147 Q71 148 87.3 147 Q103.7 146 120 147 Q136.3 148 152.7 147 Q169 146 185.3 147 Q201.7 148 218 147"/>
-</svg><h3>Water-jug lantern</h3><p>A headlamp and a jug of water light a whole room.</p></li>
+</svg><h3><a href="/skills/jug-lantern/">Water-jug lantern</a></h3><p>A headlamp and a jug of water light a whole room.</p></li>
         <li><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none" stroke="#1C1F1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
   <path class="tint" fill="#1C1F1A" fill-opacity="0.14" stroke="none" d="M70 144 C70 141 92.4 138.5 120 138.5 C147.6 138.5 170 141 170 144 C170 147 147.6 149.5 120 149.5 C92.4 149.5 70 147 70 144 Z"/>
   <path class="accent tint" fill="#D88A13" fill-opacity="0.28" stroke="none" d="M98 120 C98 107.8 107.8 98 120 98 C132.2 98 142 107.8 142 120 C142 132.2 132.2 142 120 142 C107.8 142 98 132.2 98 120 Z"/>
@@ -317,7 +330,7 @@
   <path d="M12 144 L36 144"/>
   <path class="thin" stroke-width="1.2" d="M15 144 L13 139.8 M18 144 L18 138 M21 144 L23 140.4 M23 144 L21 139.8 M26 144 L26 138 M29 144 L31 140.4"/>
   <path class="thin" stroke-width="1.2" d="M19.5 148 C19.5 147.2 20.6 146.5 22 146.5 C23.4 146.5 24.5 147.2 24.5 148 C24.5 148.8 23.4 149.5 22 149.5 C20.6 149.5 19.5 148.8 19.5 148 Z"/>
-</svg><h3>Tin-can wood stove</h3><p>A big metal can burns twigs and holds a pot.</p></li>
+</svg><h3><a href="/skills/tin-can-stove/">Tin-can wood stove</a></h3><p>A big metal can burns twigs and holds a pot.</p></li>
         <li><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none" stroke="#1C1F1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
   <path class="tint" fill="#1C1F1A" fill-opacity="0.14" stroke="none" d="M40 52 L200 44 L170 94 L72 66 Z"/>
   <path class="water tint" fill="#2B7BB9" fill-opacity="0.28" stroke="none" d="M146 146 C146 143.8 159.4 142 176 142 C192.6 142 206 143.8 206 146 C206 148.2 192.6 150 176 150 C159.4 150 146 148.2 146 146 Z"/>
@@ -338,7 +351,7 @@
   <path d="M12 144 L150 144 M196 144 L228 144"/>
   <path class="thin" stroke-width="1.2" d="M39 144 L37 139.8 M42 144 L42 138 M45 144 L47 140.4 M79 144 L77 139.8 M82 144 L82 138 M85 144 L87 140.4 M87 144 L85 139.8 M90 144 L90 138 M93 144 L95 140.4"/>
   <path class="thin" stroke-width="1.2" d="M75.5 148 C75.5 147.2 76.6 146.5 78 146.5 C79.4 146.5 80.5 147.2 80.5 148 C80.5 148.8 79.4 149.5 78 149.5 C76.6 149.5 75.5 148.8 75.5 148 Z M82.5 151 C82.5 149.6 84.1 148.5 86 148.5 C87.9 148.5 89.5 149.6 89.5 151 C89.5 152.4 87.9 153.5 86 153.5 C84.1 153.5 82.5 152.4 82.5 151 Z M205.5 148 C205.5 147.2 207.5 146.5 210 146.5 C212.5 146.5 214.5 147.2 214.5 148 C214.5 148.8 212.5 149.5 210 149.5 C207.5 149.5 205.5 148.8 205.5 148 Z"/>
-</svg><h3>Rain catcher</h3><p>A tilted tarp fills a bucket fast in the rain.</p></li>
+</svg><h3><a href="/skills/rain-catcher/">Rain catcher</a></h3><p>A tilted tarp fills a bucket fast in the rain.</p></li>
         <li><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none" stroke="#1C1F1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
   <path class="tint" fill="#1C1F1A" fill-opacity="0.14" stroke="none" d="M88 12 L152 12 L152 20 L88 20 Z"/>
   <path class="water tint" fill="#2B7BB9" fill-opacity="0.28" stroke="none" d="M86 132 L154 132 L154 142 L86 142 Z"/>
@@ -360,7 +373,7 @@
   <path d="M16 144 L16 150 L224 150 L224 144"/>
   <path d="M26 150 L26 160 M214 150 L214 160"/>
   <path class="thin" stroke-width="1.2" d="M22 147 Q38.3 146 54.7 147 Q71 148 87.3 147 Q103.7 146 120 147 Q136.3 148 152.7 147 Q169 146 185.3 147 Q201.7 148 218 147"/>
-</svg><h3>Sand and charcoal filter</h3><p>Layers turn muddy water clear. You still boil it after.</p></li>
+</svg><h3><a href="/skills/sand-filter/">Sand and charcoal filter</a></h3><p>Layers turn muddy water clear. You still boil it after.</p></li>
         <li><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none" stroke="#1C1F1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
   <path class="tint" fill="#1C1F1A" fill-opacity="0.14" stroke="none" d="M64 92 L44 134 L80 138 Z"/>
   <path d="M33 144 L33 79.6 M39 144 L39 79.6"/>
@@ -381,7 +394,7 @@
   <path class="thin" stroke-width="1.2" d="M108.5 139.5 Q113.1 139.1 115.7 143 Q111.1 143.4 108.5 139.5 Z M109.2 139.9 L115 142.6 M109.8 140.7 Q114 138.6 117.7 141.4 Q113.5 143.4 109.8 140.7 Z M110.6 140.7 L116.9 141.3 M74.9 140.5 Q79.2 138.7 82.9 141.6 Q78.6 143.4 74.9 140.5 Z M75.7 140.6 L82.1 141.5 M150.4 140.2 Q153.8 137 158.2 138.6 Q154.8 141.7 150.4 140.2 Z M151.2 140 L157.5 138.7 M63.3 141.4 Q67.7 139.9 71.2 143 Q66.8 144.6 63.3 141.4 Z M64.1 141.6 L70.4 142.9 M57.7 141.1 Q62.3 140.8 64.7 144.8 Q60.1 145.1 57.7 141.1 Z M58.4 141.4 L64 144.4 M133.3 142.9 Q136.2 139.2 140.8 140.1 Q137.9 143.7 133.3 142.9 Z M134.1 142.6 L140.1 140.3 M54.3 142.9 Q56.8 139 61.4 139.3 Q58.9 143.3 54.3 142.9 Z M55 142.5 L60.7 139.7 M76.1 141.9 Q78.5 137.9 83.1 138.1 Q80.7 142.1 76.1 141.9 Z M76.8 141.5 L82.4 138.5 M109.8 139.4 Q114.4 138.5 117.3 142.2 Q112.7 143 109.8 139.4 Z M110.5 139.6 L116.5 141.9 M116.4 141.6 Q120.4 139.2 124.4 141.6 Q120.4 144 116.4 141.6 Z M117.2 141.6 L123.6 141.6 M134.3 141.8 Q137.6 138.5 142 139.9 Q138.7 143.2 134.3 141.8 Z M135 141.6 L141.3 140.1 M176 141.6 Q180.5 140.7 183.5 144.4 Q178.9 145.2 176 141.6 Z M176.7 141.9 L182.7 144.1 M139.9 141.4 Q143.1 138 147.6 139.1 Q144.4 142.6 139.9 141.4 Z M140.7 141.2 L146.8 139.4"/>
   <path d="M12 144 L24 144 M212 144 L228 144"/>
   <path class="thin" stroke-width="1.2" d="M219 144 L217 139.8 M222 144 L222 138 M225 144 L227 140.4"/>
-</svg><h3>Tarp shelter</h3><p>A tarp over a rope keeps off rain and wind.</p></li>
+</svg><h3><a href="/skills/tarp-shelter/">Tarp shelter</a></h3><p>A tarp over a rope keeps off rain and wind.</p></li>
         <li><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none" stroke="#1C1F1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
   <path class="thin" stroke-width="1.2" d="M12 46 L228 46"/>
   <path class="thin" stroke-width="1.2" d="M14 46 L18 38 L22 46 Z M28 46 L32 36 L36 46 Z M42 46 L46 34 L50 46 Z M56 46 L60 38 L64 46 Z M70 46 L74 36 L78 46 Z M84 46 L88 34 L92 46 Z M98 46 L102 38 L106 46 Z M112 46 L116 36 L120 46 Z M126 46 L130 34 L134 46 Z M140 46 L144 38 L148 46 Z M154 46 L158 36 L162 46 Z M168 46 L172 34 L176 46 Z M182 46 L186 38 L190 46 Z M196 46 L200 36 L204 46 Z M210 46 L214 34 L218 46 Z"/>
@@ -399,11 +412,11 @@
   <path class="thin" stroke-width="1.2" d="M207.2 65.2 L207.7 66.4 M200.8 77.4 L201 78.8 M194.4 89.7 L195.5 91.1 M188 102 L188.5 103.5 M181.6 114.3 L181.9 115.9 M175.2 126.5 L176.5 128.2 M168.8 138.8 L171.8 140.6"/>
   <path d="M118.7 85.3 C118.7 83.5 120.2 82 122 82 C123.8 82 125.3 83.5 125.3 85.3 C125.3 87.1 123.8 88.6 122 88.6 C120.2 88.6 118.7 87.1 118.7 85.3 Z M122 88.6 L122 99.4 M116.6 112 L122 99.4 L127.4 112 M116 96.1 L122 91 L128 96.1"/>
   <path class="thin" stroke-width="1.2" d="M37 150 L35 145.8 M40 150 L40 144 M43 150 L45 146.4 M89 150 L87 145.8 M92 150 L92 144 M95 150 L97 146.4 M147 150 L145 145.8 M150 150 L150 144 M153 150 L155 146.4 M197 150 L195 145.8 M200 150 L200 144 M203 150 L205 146.4 M57 100 L55 95.8 M60 100 L60 94 M63 100 L65 96.4 M187 100 L185 95.8 M190 100 L190 94 M193 100 L195 96.4"/>
-</svg><h3>Signals rescuers can see</h3><p>Big ground symbols, a mirror flash and three whistle blasts.</p></li>
+</svg><h3><a href="/skills/signals/">Signals rescuers can see</a></h3><p>Big ground symbols, a mirror flash and three whistle blasts.</p></li>
       </ul>
 
       <div class="cards">
-        <h3>16 quick cards for the first minutes</h3>
+        <h3>Quick cards for the first minutes</h3>
         <ul aria-label="Quick card topics">
           <li class="red">Stop bleeding</li><li>CPR</li><li>Choking</li><li>Burns</li><li>Stroke</li>
           <li>Seizures</li><li>Heat stroke</li><li>Hypothermia</li><li>Poison</li><li>Floods</li>
@@ -422,6 +435,19 @@
         <p>The app goes online only to check for content updates and to download the maps and guides you pick.
           <a href="https://evolvlabsai.github.io/holdfast-packs/privacy.html">Read the privacy policy</a></p>
       </div>
+    </div>
+  </section>
+
+  <section class="faq" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <h2 id="faq-title">Questions</h2>
+      <dl>
+        <div><dt>Does Holdfast work with no internet or cell service?</dt><dd>Yes. Set it up once at home over Wi-Fi and pick your states. After that, the maps, directions, guides, survival skills and your family&#x27;s plan all work with no signal.</dd></div>
+        <div><dt>Is Holdfast free?</dt><dd>Yes. Holdfast is free on iPhone and Android. It has no ads and no subscription. You can leave an optional tip in the app.</dd></div>
+        <div><dt>Which places do the maps cover?</dt><dd>All 50 states and Washington, DC. You get road and topo maps, and driving and walking directions that work offline, even across state lines.</dd></div>
+        <div><dt>Do I need an account?</dt><dd>No. There is no sign-up. Your plan, contacts and supplies stay on your phone, and the private parts are encrypted.</dd></div>
+        <div><dt>Where does the information come from?</dt><dd>The guides and quick cards are based on public information from Ready.gov (FEMA), the CDC, the EPA, the USDA, the National Weather Service and US Army field manuals. Maps come from OpenStreetMap and elevation data from the USGS. Holdfast is not a government app.</dd></div>
+      </dl>
     </div>
   </section>
 
@@ -454,6 +480,7 @@
   <div class="wrap">
     <p>&copy; 2026 EvolvLabs, LLC</p>
     <nav aria-label="Footer">
+      <a href="/skills/">Survival skills</a>
       <a href="https://evolvlabsai.github.io/holdfast-packs/privacy.html">Privacy policy</a>
       <a href="https://evolvlabsai.github.io/holdfast-packs/">Content catalog</a>
       <!--email_off--><a href="mailto:support@holdfastprep.com">support@holdfastprep.com</a><!--/email_off-->

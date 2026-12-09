@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" fill="none" stroke="#1C1F1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>hidden-water: drain the water heater from the valve at the bottom</title>
+  <path class="water tint" fill="#2B7BB9" fill-opacity="0.28" stroke="none" d="M60 36 L120 36 L120 116 L60 116 Z"/>
+  <path class="water tint" fill="#2B7BB9" fill-opacity="0.28" stroke="none" d="M123 131.6 L161 131.6 L159 138 Q158 140 155 140 L129 140 Q126 140 125 138 Z"/>
+  <path d="M66 20 L114 20 Q124 20 124 30 L124 118 Q124 128 114 128 L66 128 Q56 128 56 118 L56 30 Q56 20 66 20 Z"/>
+  <path class="thin" stroke-width="1.2" d="M62 30 L62 118"/>
+  <path class="thin" stroke-width="1.2" d="M57 34 C57 36.8 71.8 39 90 39 C108.2 39 123 36.8 123 34"/>
+  <path class="thin" stroke-width="1.2" d="M57 114 C57 116.8 71.8 119 90 119 C108.2 119 123 116.8 123 114"/>
+  <path d="M76 20 L76 4 M104 20 L104 10 L186 10 L186 24"/>
+  <path class="accent" stroke="#D88A13" stroke-width="4" d="M76 -1 L76 21"/>
+  <path class="accent solid" fill="#D88A13" stroke="none" d="M73 10 C73 8.3 74.3 7 76 7 C77.7 7 79 8.3 79 10 C79 11.7 77.7 13 76 13 C74.3 13 73 11.7 73 10 Z"/>
+  <path stroke-width="3.5" d="M178 24 L194 24"/>
+  <path stroke-width="3.5" d="M180 4 L192 4 M186 4 L186 10"/>
+  <path class="accent thin" stroke="#D88A13" stroke-width="1.2" d="M200 40 L200 39 L200 38 L200 37 L200 36 L200 35 L200 34 L200 33 L200 32 L200 31 L200 30 L200 29 L200 28 L200 27 L200 26 L200 25 L200 24 L200 23 L200 22 M200 22 L202.9 27.3 M200 22 L197.1 27.3"/>
+  <path d="M124 112 L140 112 L140 118 L124 118"/>
+  <path class="water" stroke="#2B7BB9" d="M138 120 C140 122.7 136 125.3 138 128"/>
+  <path d="M119 126 L165 126 M122 126 L125 137 Q126 140 129 140 L155 140 Q158 140 159 137 L162 126"/>
+  <path class="water" stroke="#2B7BB9" d="M124 131.6 L160 131.6"/>
+  <path d="M119 132 L113 132 M165 132 L171 132"/>
+  <path d="M64 128 L60 140 M116 128 L120 140"/>
+  <path d="M12 140 L228 140"/>
+</svg>
